@@ -45,6 +45,16 @@ export default function App() {
   const [route, navigate] = useRoute();
   const [selected, setSelected] = useState<Match | null>(null);
 
+  // Once the banner has scrolled out of view, the bar at the top shows a compact title instead.
+  const [compact, setCompact] = useState(false);
+  useEffect(() => {
+    const banner = document.querySelector('.banner');
+    if (!banner || typeof IntersectionObserver === 'undefined') return;
+    const io = new IntersectionObserver(([e]) => setCompact(!e.isIntersecting));
+    io.observe(banner);
+    return () => io.disconnect();
+  }, []);
+
   useEffect(() => {
     fetch(`${import.meta.env.BASE_URL}data/rugby_results.csv`)
       .then((r) => {
@@ -79,7 +89,20 @@ export default function App() {
     <MatchDetailContext.Provider value={setSelected}>
     <div className="app">
       <Banner />
-      <header className="top">
+      <header className={`top ${compact ? 'compact' : ''}`}>
+        <a
+          className="mini-brand"
+          href="#/"
+          aria-hidden={!compact}
+          tabIndex={compact ? 0 : -1}
+          onClick={(e) => {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          }}
+          title="Back to top"
+        >
+          <span aria-hidden="true">🏉</span> RugbyNations
+        </a>
         <div className="top-right">
         <nav className="tabs" aria-label="Sections">
           {TABS.map((t) => (

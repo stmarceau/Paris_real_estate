@@ -41,6 +41,8 @@ entre les nations de la Coupe du monde et comparer les bilans historiques d'une 
 - Thème clair / sombre automatique, mise en page mobile.
 - Bannière du site et emblème repris de la planche « Bannière du site » du canevas « Logo Rugby Nations »
   (police Barlow Condensed chargée depuis Google Fonts).
+  Quand la bannière sort de l'écran, un titre compact « 🏉 RugbyNations » apparaît dans la barre fixée en haut
+  (fine barre dédiée sur téléphone) ; un clic ramène en haut de la page.
 
 ## Données
 

@@ -538,3 +538,28 @@ select:focus-visible, input:focus-visible, button:focus-visible, summary:focus-v
   .banner-wordmark { font-size: clamp(26px, 9.4vw, 44px); }
   .banner-emblem { width: clamp(60px, 20vw, 96px); height: clamp(60px, 20vw, 96px); }
 }
+
+/* ---------- compact title once the banner has scrolled away ---------- */
+.mini-brand {
+  font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 1.45rem;
+  letter-spacing: 0.5px; text-transform: uppercase; color: var(--text); text-decoration: none; white-space: nowrap;
+  display: inline-flex; align-items: center; gap: 8px;
+  opacity: 0; transform: translateY(-4px); pointer-events: none; transition: opacity 0.25s ease, transform 0.25s ease;
+}
+.mini-brand:hover { text-decoration: none; }
+.top.compact .mini-brand { opacity: 1; transform: none; pointer-events: auto; }
+@media (max-width: 640px) {
+  /* Phones: no top bar while the banner shows; a slim bar with the title slides in after it. */
+  .top.compact {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 25;
+    padding: max(8px, env(safe-area-inset-top)) 16px 8px;
+    border-bottom: 0.5px solid var(--border);
+    animation: bar-in 0.25s ease;
+  }
+  .top.compact::before {
+    display: block; left: 0; right: 0;
+  }
+  .top:not(.compact) .mini-brand { display: none; }
+  .mini-brand { font-size: 1.3rem; }
+  @keyframes bar-in { from { transform: translateY(-100%); } to { transform: none; } }
+}
