@@ -12,7 +12,7 @@ entre les nations de la Coupe du monde et comparer les bilans historiques d'une 
 - **Compétitions** : Coupe du monde (podium, phase finale, poules), Tournoi des Six Nations (et Tournoi
   britannique / Cinq Nations), Tri-Nations / Rugby Championship, Pacific Nations Cup, Championnat d'Europe,
   Nations Championship, tests d'automne et qualifications : classement calculé et résultats de chaque édition.
-  Au-dessus du filtre d'édition, un **palmarès** (« Roll of honour ») compte les 1res, 2es et 3es places de
+  Au-dessus du filtre d'édition, un **palmarès** (« Hall of fame ») compte les 1res, 2es et 3es places de
   chaque équipe (🥇 🥈 🥉) ; un clic sur une équipe affiche les années de chaque place (cliquables), les titres
   partagés et les Grands Chelems. Coupe du monde : vainqueur et perdant de la finale, vainqueur de la petite
   finale ; championnats : classement calculé (places partagées à égalité de points dans le Tournoi avant 1994).

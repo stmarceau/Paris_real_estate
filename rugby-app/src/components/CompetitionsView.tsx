@@ -314,7 +314,7 @@ function Honours({
   if (!editions[0]?.family.table) {
     return (
       <div className="card honours">
-        <h3>Roll of honour</h3>
+        <h3>Hall of fame</h3>
         <p className="muted small">Not available for this competition: it has no league table or final to decide a winner.</p>
       </div>
     );
@@ -331,7 +331,7 @@ function Honours({
 
   return (
     <div className="card honours">
-      <h3>Roll of honour</h3>
+      <h3>Hall of fame</h3>
       {winners.length === 0 ? (
         <p className="muted small">No edition of this competition can be given a winner from the data.</p>
       ) : (
