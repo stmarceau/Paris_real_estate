@@ -82,3 +82,34 @@ export function Banner() {
     </section>
   );
 }
+
+/**
+ * The banner's rugby ball on its own, drawn at emoji size: white ball, navy outline, seams and
+ * lacing, tilted like in the emblem. Used instead of the 🏉 emoji.
+ */
+export function BallIcon({ size = 24, title }: { size?: number; title?: string }) {
+  return (
+    <svg
+      className="ball-icon"
+      width={size}
+      height={size}
+      viewBox="-60 -60 120 120"
+      role={title ? 'img' : undefined}
+      aria-label={title}
+      aria-hidden={title ? undefined : true}
+    >
+      <g transform="rotate(-35)">
+        <ellipse cx="0" cy="0" rx="52" ry="31" fill="#FFFFFF" stroke={NAVY} strokeWidth="6" />
+        <path d="M -37 -20 Q -27 0 -37 20" fill="none" stroke={NAVY} strokeWidth="4.5" strokeLinecap="round" />
+        <path d="M 37 -20 Q 27 0 37 20" fill="none" stroke={NAVY} strokeWidth="4.5" strokeLinecap="round" />
+        <line x1="-19" y1="0" x2="19" y2="0" stroke={NAVY} strokeWidth="4.5" strokeLinecap="round" />
+        <g stroke={NAVY} strokeWidth="4" strokeLinecap="round">
+          <line x1="-12" y1="-7" x2="-12" y2="7" />
+          <line x1="-4" y1="-7" x2="-4" y2="7" />
+          <line x1="4" y1="-7" x2="4" y2="7" />
+          <line x1="12" y1="-7" x2="12" y2="7" />
+        </g>
+      </g>
+    </svg>
+  );
+}

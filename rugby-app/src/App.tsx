@@ -7,7 +7,7 @@ import { OverviewView } from './components/OverviewView';
 import { CompetitionsView } from './components/CompetitionsView';
 import type { LeftOut } from './competitions';
 import { MatchDetailContext, MatchSheet } from './components/MatchSheet';
-import { Banner } from './components/Banner';
+import { BallIcon, Banner } from './components/Banner';
 
 /** Line icons in the style of system symbols (24×24, drawn with the current text colour). */
 const ICONS: Record<View, JSX.Element> = {
@@ -101,7 +101,7 @@ export default function App() {
           }}
           title="Back to top"
         >
-          <span aria-hidden="true">🏉</span> RugbyNations
+          <BallIcon size={26} /> RugbyNations
         </a>
         <div className="top-right">
         <nav className="tabs" aria-label="Sections">

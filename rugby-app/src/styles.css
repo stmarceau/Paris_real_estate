@@ -563,3 +563,4 @@ select:focus-visible, input:focus-visible, button:focus-visible, summary:focus-v
   .mini-brand { font-size: 1.3rem; }
   @keyframes bar-in { from { transform: translateY(-100%); } to { transform: none; } }
 }
+.ball-icon { display: inline-block; flex: none; vertical-align: -0.2em; }
