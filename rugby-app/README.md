@@ -39,6 +39,8 @@ entre les nations de la Coupe du monde et comparer les bilans historiques d'une 
 - Les anciens liens en français (`#/face-a-face`, `#/resultats`, `#/bilans`, `equipe=`, `periode=`…) restent valides.
 - L'état est dans l'URL (`#/head-to-head?a=France&b=New+Zealand`) : chaque vue se partage.
 - Thème clair / sombre automatique, mise en page mobile.
+- Bannière du site et emblème repris de la planche « Bannière du site » du canevas « Logo Rugby Nations »
+  (police Barlow Condensed chargée depuis Google Fonts).
 
 ## Données
 
