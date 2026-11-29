@@ -63,7 +63,7 @@ export function Banner() {
             Rugby<span className="banner-accent">Nations</span>
           </p>
           <span className="banner-rule" aria-hidden="true" />
-          <p className="banner-tagline">Le choc des nations</p>
+          <p className="banner-tagline">The clash of nations</p>
         </div>
       </div>
       <div className="banner-pitch" aria-hidden="true">
