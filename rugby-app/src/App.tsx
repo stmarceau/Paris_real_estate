@@ -7,7 +7,7 @@ import { OverviewView } from './components/OverviewView';
 import { CompetitionsView } from './components/CompetitionsView';
 import type { LeftOut } from './competitions';
 import { MatchDetailContext, MatchSheet } from './components/MatchSheet';
-import { Banner, Emblem } from './components/Banner';
+import { Banner } from './components/Banner';
 
 /** Line icons in the style of system symbols (24×24, drawn with the current text colour). */
 const ICONS: Record<View, JSX.Element> = {
@@ -80,12 +80,6 @@ export default function App() {
     <div className="app">
       <Banner />
       <header className="top">
-        <div className="brand">
-          <span className="logo" aria-hidden>
-            <Emblem size={30} />
-          </span>
-          <span className="brand-name">RugbyNation</span>
-        </div>
         <div className="top-right">
         <nav className="tabs" aria-label="Sections">
           {TABS.map((t) => (

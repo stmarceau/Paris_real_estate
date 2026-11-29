@@ -53,14 +53,14 @@ export function Emblem({ size, title }: { size: number; title?: string }) {
 
 export function Banner() {
   return (
-    <section className="banner" aria-label="Rugby Nations">
+    <section className="banner" aria-label="RugbyNations">
       <div className="banner-main">
         <span className="banner-emblem">
-          <Emblem size={216} title="Rugby Nations emblem: a rugby ball between the posts in front of a globe" />
+          <Emblem size={216} title="RugbyNations emblem: a rugby ball between the posts in front of a globe" />
         </span>
         <div className="banner-text">
           <p className="banner-wordmark">
-            <span>Rugby</span> <span className="banner-accent">Nations</span>
+            Rugby<span className="banner-accent">Nations</span>
           </p>
           <span className="banner-rule" aria-hidden="true" />
           <p className="banner-tagline">Le choc des nations</p>

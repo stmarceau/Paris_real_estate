@@ -504,7 +504,7 @@ select:focus-visible, input:focus-visible, button:focus-visible, summary:focus-v
 .banner-emblem svg { width: 100%; height: 100%; display: block; }
 .banner-text { display: flex; flex-direction: column; gap: clamp(4px, 0.7vw, 10px); min-width: 0; }
 .banner-wordmark {
-  margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; column-gap: clamp(8px, 1.4vw, 20px);
+  margin: 0;
   font-size: clamp(40px, 6.7vw, 96px); font-weight: 800; line-height: 0.9; letter-spacing: clamp(1px, 0.2vw, 3px); text-transform: uppercase;
 }
 .banner-accent { color: #E0A526; }
@@ -525,4 +525,16 @@ select:focus-visible, input:focus-visible, button:focus-visible, summary:focus-v
   .banner { height: auto; padding: 20px 0; }
   .banner-pitch { display: none; }
   .banner-main { padding-right: 16px; }
+}
+
+/* The navigation bar now holds only the tabs: on desktop they sit at the right; on phones the
+   tabs are a fixed bottom bar, so the top bar itself is not shown. */
+@media (max-width: 640px) {
+  .top { position: static; padding: 0; margin: 0; min-height: 0; }
+  .top::before { display: none; }
+}
+@media (max-width: 640px) {
+  /* "RugbyNations" is one word: size it to the screen so it never gets cut. */
+  .banner-wordmark { font-size: clamp(26px, 9.4vw, 44px); }
+  .banner-emblem { width: clamp(60px, 20vw, 96px); height: clamp(60px, 20vw, 96px); }
 }

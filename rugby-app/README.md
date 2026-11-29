@@ -1,4 +1,4 @@
-# 🏉 RugbyNation
+# RugbyNations
 
 Web app responsive (React + TypeScript + Vite), **interface en anglais**, pour consulter les résultats des matchs de rugby
 entre les nations de la Coupe du monde et comparer les bilans historiques d'une équipe contre une autre.
