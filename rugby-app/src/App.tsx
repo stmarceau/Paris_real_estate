@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { PERIODS, TEAMS, formatDate, isKnownTeam, loadLocalMatches, matchesFromCSV, periodById, saveLocalMatches, type Match } from './data';
 import { useRoute, type View } from './router';
 import { HeadToHeadView } from './components/HeadToHeadView';
@@ -44,6 +44,16 @@ export default function App() {
   const [compMeta, setCompMeta] = useState<Record<string, LeftOut>>({});
   const [route, navigate] = useRoute();
   const [selected, setSelected] = useState<Match | null>(null);
+
+  // Changing page (tab) starts at the top; changing a filter within a page keeps the scroll.
+  const firstView = useRef(true);
+  useEffect(() => {
+    if (firstView.current) {
+      firstView.current = false;
+      return;
+    }
+    window.scrollTo({ top: 0 });
+  }, [route.view]);
 
   // Once the banner has scrolled out of view, the bar at the top shows a compact title instead.
   const [compact, setCompact] = useState(false);
