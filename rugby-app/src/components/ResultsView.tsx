@@ -1,7 +1,6 @@
 import { useMemo, useState } from 'react';
 import { sortByDateDesc, type Match } from '../data';
 import { involves } from '../stats';
-import { AddMatchForm } from './AddMatchForm';
 import { MatchRow, TeamSelect } from './common';
 
 const PAGE = 40;
@@ -11,14 +10,12 @@ export function ResultsView({
   teamName,
   opponent,
   onFilter,
-  onAdd,
   onRemove,
 }: {
   matches: Match[];
   teamName: string;
   opponent: string;
   onFilter: (team: string, opponent: string) => void;
-  onAdd: (m: Match) => void;
   onRemove: (id: string) => void;
 }) {
   const years = useMemo(() => {
@@ -30,7 +27,6 @@ export function ResultsView({
   const [to, setTo] = useState<number | ''>('');
   const [wcOnly, setWcOnly] = useState(false);
   const [limit, setLimit] = useState(PAGE);
-  const [adding, setAdding] = useState(false);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -81,20 +77,9 @@ export function ResultsView({
           <button className="btn ghost" onClick={reset}>
             Reset
           </button>
-          <button className="btn" onClick={() => setAdding((s) => !s)}>
-            {adding ? 'Close' : '+ Add a result'}
-          </button>
         </div>
       </div>
 
-      {adding && (
-        <AddMatchForm
-          onAdd={(m) => {
-            onAdd(m);
-            setAdding(false);
-          }}
-        />
-      )}
 
       <p className="count muted">
         {filtered.length.toLocaleString('en-GB')} {filtered.length === 1 ? 'match' : 'matches'}

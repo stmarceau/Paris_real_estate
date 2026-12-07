@@ -179,7 +179,6 @@ export default function App() {
             teamName={validTeam(p.get('team'), '')}
             opponent={validTeam(p.get('opponent'), '')}
             onFilter={(team, opponent) => navigate('results', { team, opponent })}
-            onAdd={(m) => updateLocal([...local, m])}
             onRemove={(id) => updateLocal(local.filter((m) => m.id !== id))}
           />
         )}

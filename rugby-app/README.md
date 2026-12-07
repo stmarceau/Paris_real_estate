@@ -34,8 +34,6 @@ entre les nations de la Coupe du monde et comparer les bilans historiques d'une 
 - **Bilans** : classement au % de victoires par groupe (Six Nations + Rugby Championship, qualifiés 2027,
   toutes), bilan d'une équipe
   contre chaque adversaire, matrice de tous les face-à-face.
-- **Ajouter un résultat** : enregistre un match récent dans le navigateur (localStorage) ; il est pris
-  en compte dans toutes les statistiques.
 - Les anciens liens en français (`#/face-a-face`, `#/resultats`, `#/bilans`, `equipe=`, `periode=`…) restent valides.
 - L'état est dans l'URL (`#/head-to-head?a=France&b=New+Zealand`) : chaque vue se partage.
 - Thème clair / sombre automatique, mise en page mobile.
