@@ -72,8 +72,9 @@ chronologie, ni noms de joueurs, ni compositions, ni vidéos. Pour les mêmes ma
 ils complètent le détail quand l'archive n'en a pas **et** qu'il redonne exactement le score officiel
 (2 088 matchs : la couverture passe de 1 397 à 3 485 matchs).
 
-Mise à jour des données : **automatique chaque lundi à 8 h (heure de Paris)**
-via `.github/workflows/update-rugby-data.yml` : re-télécharge l'archive, régénère le CSV, lance les tests
+Mise à jour des données : **automatique chaque lundi à 8 h (heure de Paris)**, lancée par une tâche
+programmée Claude (la programmation de GitHub ne se déclenchait pas), avec une vérification à 9 h 13 qui
+relance et alerte en cas d'oubli ou d'échec. Le workflow `.github/workflows/update-rugby-data.yml` : re-télécharge l'archive, régénère le CSV, lance les tests
 et, s'il y a de nouveaux matchs, commite sur `main` et redéploie le site. Lancement manuel possible via
 *Actions → Weekly rugby data update → Run workflow*, ou en local : `python3 scripts/update_data.py`.
 La mise à jour est refusée si l'archive renvoie nettement moins de matchs qu'avant (source cassée).

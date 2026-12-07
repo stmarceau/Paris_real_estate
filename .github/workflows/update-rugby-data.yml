@@ -1,14 +1,11 @@
-# Every Monday at 8:00 (Paris time): refresh rugby-app/public/data/rugby_results.csv from
-# Nuck's Rugby Archive. If new matches came in, test, commit to main and redeploy.
+# Refresh rugby-app/public/data/rugby_results.csv from Nuck's Rugby Archive. If new
+# matches came in, test, commit to main and redeploy.
+# Started every Monday at 8:00 (Paris time) by a Claude scheduled task that dispatches this
+# workflow: GitHub's own schedule did not fire reliably for this repository. Can also be run
+# by hand (Actions → Weekly rugby data update → Run workflow).
 name: Weekly rugby data update
 
 on:
-  schedule:
-    # GitHub schedules run in UTC, without daylight saving time. 8:00 in Paris is 07:00 UTC in
-    # winter and 06:00 UTC in summer: both are scheduled and the "paris-time" job keeps only the
-    # one that falls at 8 in Paris. GitHub may start scheduled runs a few minutes late.
-    - cron: '0 6 * * 1'
-    - cron: '0 7 * * 1'
   workflow_dispatch:
 
 permissions:
@@ -21,25 +18,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  paris-time:
-    runs-on: ubuntu-latest
-    outputs:
-      go: ${{ steps.check.outputs.go }}
-    steps:
-      - id: check
-        run: |
-          hour=$(TZ=Europe/Paris date +%H)
-          echo "Paris time: $(TZ=Europe/Paris date '+%A %H:%M')"
-          if [ "${{ github.event_name }}" != "schedule" ] || [ "$hour" = "08" ]; then
-            echo "go=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "go=false" >> "$GITHUB_OUTPUT"
-            echo "Not 8 o'clock in Paris: the other scheduled run does the update." >> "$GITHUB_STEP_SUMMARY"
-          fi
-
   update:
-    needs: paris-time
-    if: needs.paris-time.outputs.go == 'true'
     runs-on: ubuntu-latest
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
