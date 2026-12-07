@@ -2406,7 +2406,7 @@ date,home_team,away_team,home_score,away_score,competition,stadium,city,country,
 2000-06-03,Samoa,Fiji,31,17,,Apia,,,False,False,4,1,3,0,0,0,2,2,1,0,0,0,Pacific Rim Championship,,espn
 2000-06-03,Japan,Tonga,25,26,,Tokyo,,,False,False,3,2,2,0,0,0,4,3,0,0,0,0,Pacific Rim Championship,,espn
 2000-06-03,Argentina,Ireland,34,23,,Buenos Aires,,,False,False,3,2,5,0,0,0,4,0,1,0,0,0,Ireland tour,,espn
-2000-06-10,USA,Ireland,3,83,,Manchester,Manchester,England,False,False,0,0,1,0,0,0,13,9,0,0,0,0,Ireland tour,,espn
+2000-06-10,USA,Ireland,3,83,,Manchester,Manchester,United States,False,False,0,0,1,0,0,0,13,9,0,0,0,0,Ireland tour,,espn
 2000-06-10,South Africa,Canada,51,18,,East London,,,False,False,8,4,1,0,0,0,2,1,2,0,0,0,Canada tour,,espn
 2000-06-10,Samoa,Japan,68,9,,Apia,,,False,False,10,6,2,0,0,0,0,0,3,0,0,0,Pacific Rim Championship,,espn
 2000-06-16,New Zealand,Tonga,102,0,,North Shore City,,,False,False,15,12,1,0,0,0,0,0,0,0,0,0,Tonga tour,,espn
@@ -3690,7 +3690,7 @@ date,home_team,away_team,home_score,away_score,competition,stadium,city,country,
 2013-06-23,Japan,USA,38,20,,Prince Chichibu Memorial Ground,Tokyo,Japan,False,False,6,4,0,0,0,0,3,1,1,0,0,0,Pacific Nations Cup,,espn
 2013-06-23,Fiji,Tonga,34,21,,Tokyo,,,False,False,4,4,2,0,0,0,2,1,3,0,0,0,Pacific Nations Cup,,espn
 2013-08-17,USA,Canada,9,27,,Charleston,,,False,False,0,0,3,0,0,0,3,3,2,0,0,0,2015 Rugby World Cup Qualifier,,espn
-2013-08-17,South Africa,Argentina,73,13,2013 The Rugby Championship,ANZ Stadium,Sydney,Australia,False,False,9,8,4,0,0,0,1,1,2,0,0,0,Rugby Championship,,archive
+2013-08-17,South Africa,Argentina,73,13,2013 The Rugby Championship,FNB Stadium,Soweto,South Africa,False,False,9,8,4,0,0,0,1,1,2,0,0,0,Rugby Championship,,archive
 2013-08-17,Australia,New Zealand,29,47,2013 The Rugby Championship,Sydney,,,False,False,2,2,5,0,0,0,6,4,3,0,0,0,Rugby Championship / Bledisloe Cup,,archive
 2013-08-24,New Zealand,Australia,27,16,2013 The Rugby Championship,Wellington,,,False,False,2,1,5,0,0,0,1,1,3,0,0,0,Rugby Championship / Bledisloe Cup,,espn
 2013-08-24,Canada,USA,13,11,,Toronto,,,False,False,2,0,1,0,0,0,1,0,2,0,0,0,2015 Rugby World Cup Qualifier,,espn
@@ -3800,7 +3800,7 @@ date,home_team,away_team,home_score,away_score,competition,stadium,city,country,
 2014-07-02,Namibia,Zimbabwe,24,20,,Antananarive,,,False,False,,,,,,,,,,,,,2015 Rugby World Cup Qualifier / African CAR Championship,,
 2014-08-02,Uruguay,Hong Kong,28,3,,Montevideo,,,False,False,2,0,6,0,0,0,0,0,1,0,0,0,2015 Rugby World Cup Qualifier,,espn
 2014-08-02,Russia,Zimbabwe,23,15,,Krasnoyarsk,,,False,False,,,,,,,,,,,,,2015 Rugby World Cup Qualifier,,
-2014-08-16,South Africa,Argentina,13,6,2014 The Rugby Championship,ANZ Stadium,Sydney,Australia,False,False,1,1,2,0,0,0,0,0,2,0,0,0,Rugby Championship,,archive
+2014-08-16,South Africa,Argentina,13,6,2014 The Rugby Championship,Loftus Versfeld,Pretoria,South Africa,False,False,1,1,2,0,0,0,0,0,2,0,0,0,Rugby Championship,,archive
 2014-08-16,Australia,New Zealand,12,12,2014 The Rugby Championship,Sydney,,,False,False,0,0,4,0,0,0,0,0,4,0,0,0,Rugby Championship / Bledisloe Cup,,espn
 2014-08-23,New Zealand,Australia,51,20,2014 The Rugby Championship,Auckland,,,False,False,5,6,3,0,0,1,2,2,2,0,0,0,Rugby Championship / Bledisloe Cup,,espn
 2014-08-23,Argentina,South Africa,31,33,2014 The Rugby Championship,Estadio Padre Ernesto Martearena,Salta,Argentina,False,False,3,2,3,1,0,0,3,3,4,0,0,0,Rugby Championship,,archive
@@ -4547,13 +4547,13 @@ date,home_team,away_team,home_score,away_score,competition,stadium,city,country,
 2021-11-13,Ireland,New Zealand,29,20,,,,,False,False,,,,,,,,,,,,,,,
 2021-11-13,England,Australia,32,15,,,,,False,False,,,,,,,,,,,,,,,
 2021-11-14,Spain,Russia,49,12,2021 Rugby Europe Championship,Estadio Nacional Universidad Complutense,Madrid,Spain,False,False,7,7,0,0,0,0,2,1,0,0,0,0,,,archive
-2021-11-14,Wales,Fiji,38,23,,,,,False,False,,,,,,,,,,,,,,,
-2021-11-14,France,Georgia,41,15,,,,,False,False,,,,,,,,,,,,,,,
-2021-11-20,Wales,Australia,29,28,,,Cardiff,,False,False,,,,,,,,,,,,,,,
-2021-11-20,Scotland,Japan,20,29,,,,,False,False,,,,,,,,,,,,,,,
+2021-11-14,Wales,Fiji,38,23,2021 Autumn Nations Series,Millennium Stadium,Cardiff,Wales,False,False,6,4,0,0,0,0,2,2,3,0,0,0,,,archive
+2021-11-14,France,Georgia,41,15,2021 Autumn Nations Series,Stade Matmut-Atlantique,Bordeaux,France,False,False,5,3,1,0,0,1,2,1,1,0,0,0,,,archive
+2021-11-20,Wales,Australia,29,28,2021 Autumn Nations Series,Millennium Stadium,Cardiff,Wales,False,False,2,2,5,0,0,0,3,2,3,0,0,0,,,archive
+2021-11-20,Scotland,Japan,29,20,2021 Autumn Nations Series,Murrayfield,Edinburgh,Scotland,False,False,4,3,1,0,0,0,1,0,5,0,0,0,,,archive
 2021-11-20,Romania,Tonga,32,20,,,,,False,False,,,,,,,,,,,,,,,
-2021-11-20,Italy,Uruguay,17,10,,,,,False,False,,,,,,,,,,,,,,,
-2021-11-20,Georgia,Fiji,15,15,,,,,False,False,,,,,,,,,,,,,,,
+2021-11-20,Italy,Uruguay,17,10,2021 Autumn Nations Series,Stadio Sergio Lanfranchi,Parma,Italy,False,False,2,2,1,0,0,0,1,1,1,0,0,0,,,archive
+2021-11-20,Georgia,Fiji,15,15,,Estadio El Deleite,Aranjuez,Spain,True,False,0,0,5,0,0,0,2,1,1,0,0,0,,,archive
 2021-11-20,France,New Zealand,40,25,2021 Autumn Nations Series,Stade de France,Paris,France,False,False,4,4,4,0,0,0,3,2,2,0,0,0,,,archive
 2021-11-20,England,South Africa,27,26,2021 Autumn Nations Series,Twickenham,London,England,False,False,3,3,2,0,0,0,1,0,7,0,0,0,,,archive
 2021-11-21,Ireland,Argentina,53,7,2021 Autumn Nations Series,Aviva Stadium,Dublin,Ireland,False,False,7,6,2,0,0,0,1,1,0,0,0,0,,,archive
