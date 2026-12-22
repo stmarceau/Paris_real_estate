@@ -68,15 +68,38 @@
   ]
  },
  "2021 Men's Rugby World Cup Qualifying": {
-  "leftOut": 1,
+  "leftOut": 3,
   "teams": [
+   "Brazil",
    "Cook Islands"
+  ]
+ },
+ "2021 Rugby Africa Cup": {
+  "leftOut": 4,
+  "teams": [
+   "Burkina Faso",
+   "Madagascar"
   ]
  },
  "2021 Rugby Europe Championship": {
   "leftOut": 5,
   "teams": [
    "Netherlands"
+  ]
+ },
+ "2022 Men's Internationals": {
+  "leftOut": 1,
+  "teams": [
+   "Belgium"
+  ]
+ },
+ "2022 Rugby Africa Cup": {
+  "leftOut": 5,
+  "teams": [
+   "Algeria",
+   "Burkina Faso",
+   "Kenya",
+   "Uganda"
   ]
  },
  "2022 Rugby Europe Championship": {
@@ -89,6 +112,21 @@
   "leftOut": 2,
   "teams": [
    "Brazil"
+  ]
+ },
+ "2023 Men's Internationals": {
+  "leftOut": 2,
+  "teams": [
+   "Germany"
+  ]
+ },
+ "2023 Rugby Europe Championship": {
+  "leftOut": 8,
+  "teams": [
+   "Belgium",
+   "Germany",
+   "Netherlands",
+   "Poland"
   ]
  },
  "2023 Rugby World Cup Final Qualification Tournament": {

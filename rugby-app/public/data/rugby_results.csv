@@ -3923,7 +3923,7 @@ date,home_team,away_team,home_score,away_score,competition,stadium,city,country,
 2015-09-05,France,Scotland,19,16,,Stade de France,,,False,False,1,1,4,0,0,0,1,1,3,0,0,0,Scotland tour,,archive
 2015-09-05,England,Ireland,21,13,,Twickenham,London,England,False,False,2,1,3,0,0,0,1,1,2,0,0,0,Ireland tour / Millennium Trophy,,archive
 2015-09-06,Canada,Fiji,18,47,,The Stoop,,,False,False,3,0,1,0,0,0,5,5,4,0,0,0,Canada tour / Fiji tour,,espn
-2015-09-18,England,Fiji,35,11,2015 Rugby World Cup,Twickenham,,,False,True,3,3,3,0,0,1,1,0,2,0,0,0,Rugby World Cup,Pool A,espn
+2015-09-18,England,Fiji,35,11,2015 Rugby World Cup,Twickenham,London,England,False,True,3,3,3,0,0,1,1,0,2,0,0,0,Rugby World Cup,Pool A,archive
 2015-09-19,Japan,South Africa,34,32,2015 Rugby World Cup,Brighton Community Stadium,Brighton,England,True,True,3,2,5,0,0,0,4,3,2,0,0,0,Rugby World Cup,Pool B,archive
 2015-09-19,Georgia,Tonga,17,10,2015 Rugby World Cup,Kingsholm,Gloucester,England,True,True,2,2,1,0,0,0,1,1,1,0,0,0,Rugby World Cup,Pool C,archive
 2015-09-19,France,Italy,32,10,2015 Rugby World Cup,Twickenham,,,True,True,2,2,6,0,0,0,1,1,1,0,0,0,Rugby World Cup,Pool D,archive
@@ -3943,7 +3943,7 @@ date,home_team,away_team,home_score,away_score,competition,stadium,city,country,
 2015-09-27,Ireland,Romania,44,10,2015 Rugby World Cup,Wembley,,,True,True,6,4,2,0,0,0,1,1,1,0,0,0,Rugby World Cup,Pool D,espn
 2015-09-27,Australia,Uruguay,65,3,2015 Rugby World Cup,Villa Park,Birmingham,England,True,True,11,5,0,0,0,0,0,0,1,0,0,0,Rugby World Cup,Pool A,archive
 2015-09-29,Namibia,Tonga,21,35,2015 Rugby World Cup,Exeter,,,True,True,3,3,0,0,0,0,5,2,2,0,0,0,Rugby World Cup,Pool C,archive
-2015-10-01,Wales,Fiji,23,13,2015 Rugby World Cup,Millennium Stadium,,,False,True,2,2,3,0,0,0,1,1,2,0,0,0,Rugby World Cup,Pool A,espn
+2015-10-01,Wales,Fiji,23,13,2015 Rugby World Cup,Millennium Stadium,Cardiff,Wales,False,True,2,2,3,0,0,0,1,1,2,0,0,0,Rugby World Cup,Pool A,archive
 2015-10-01,Canada,France,18,41,2015 Rugby World Cup,Milton Keynes,,,True,True,2,1,2,0,0,0,5,5,2,0,0,0,Rugby World Cup,Pool D,archive
 2015-10-02,Georgia,New Zealand,10,43,2015 Rugby World Cup,Millennium Stadium,Cardiff,Wales,True,True,1,1,1,0,0,0,7,4,0,0,0,0,Rugby World Cup,Pool C,archive
 2015-10-03,Scotland,South Africa,16,34,2015 Rugby World Cup,St James' Park,Newcastle,,True,True,1,1,3,0,0,0,3,2,4,1,0,0,Rugby World Cup,Pool B,archive
@@ -4370,50 +4370,50 @@ date,home_team,away_team,home_score,away_score,competition,stadium,city,country,
 2019-09-07,Canada,USA,15,20,,Vancouver,,,False,False,2,1,1,0,0,0,3,1,1,0,0,0,United States of America tour,,espn
 2019-09-07,Australia,Samoa,34,15,,Parramatta,,,False,False,6,2,0,0,0,0,2,1,1,0,0,0,Samoa tour,,espn
 2019-09-20,Japan,Russia,30,10,2019 Rugby World Cup,Tokyo Stadium,Chofu,Japan,False,True,4,2,2,0,0,0,1,1,1,0,0,0,Rugby World Cup,Pool A,espn
-2019-09-21,New Zealand,South Africa,23,13,2019 Rugby World Cup,Yokohama,,,True,True,2,2,3,0,0,0,1,1,1,1,0,0,Rugby World Cup,Pool B,espn
-2019-09-21,Australia,Fiji,39,21,2019 Rugby World Cup,Sapporo,,,True,True,6,3,1,0,0,0,2,1,3,0,0,0,Rugby World Cup,Pool D,espn
-2019-09-21,Argentina,France,21,23,2019 Rugby World Cup,Tokyo,,,True,True,2,1,3,0,0,0,2,2,2,1,0,0,Rugby World Cup,Pool C,espn
-2019-09-22,Italy,Namibia,47,22,2019 Rugby World Cup,Osaka,,,True,True,6,5,0,0,0,1,3,2,1,0,0,0,Rugby World Cup,Pool B,espn
-2019-09-22,Ireland,Scotland,27,3,2019 Rugby World Cup,Yokohama,,,True,True,4,2,1,0,0,0,0,0,1,0,0,0,Rugby World Cup,Pool A,espn
-2019-09-22,England,Tonga,35,3,2019 Rugby World Cup,Sapporo,,,True,True,4,3,3,0,0,0,0,0,1,0,0,0,Rugby World Cup,Pool C,espn
-2019-09-23,Georgia,Wales,14,43,2019 Rugby World Cup,Aichi,,,True,True,2,2,0,0,0,0,6,5,1,0,0,0,Rugby World Cup,Pool D,espn
-2019-09-24,Russia,Samoa,9,34,2019 Rugby World Cup,Kumagaya,,,True,True,0,0,2,1,0,0,6,2,0,0,0,0,Rugby World Cup,Pool A,espn
-2019-09-25,Fiji,Uruguay,27,30,2019 Rugby World Cup,Kamaishi,,,True,True,5,1,0,0,0,0,3,3,3,0,0,0,Rugby World Cup,Pool D,espn
-2019-09-26,England,USA,45,7,2019 Rugby World Cup,Kobe,,,True,True,7,5,0,0,0,0,1,1,0,0,0,0,Rugby World Cup,Pool C,espn
-2019-09-26,Canada,Italy,7,48,2019 Rugby World Cup,Fukuoka,,,True,True,1,1,0,0,0,0,6,4,1,0,0,1,Rugby World Cup,Pool B,espn
-2019-09-28,Namibia,South Africa,3,57,2019 Rugby World Cup,Aichi,,,True,True,0,0,1,0,0,0,9,6,0,0,0,0,Rugby World Cup,Pool B,espn
+2019-09-21,New Zealand,South Africa,23,13,2019 Rugby World Cup,International Stadium Yokohama,Yokohama,Japan,True,True,2,2,3,0,0,0,1,1,1,1,0,0,Rugby World Cup,Pool B,archive
+2019-09-21,Australia,Fiji,39,21,2019 Rugby World Cup,Sapporo Dome,Sapporo,Japan,True,True,6,3,1,0,0,0,2,1,3,0,0,0,Rugby World Cup,Pool D,archive
+2019-09-21,Argentina,France,21,23,2019 Rugby World Cup,Tokyo Stadium,Chofu,Japan,True,True,2,1,3,0,0,0,2,2,2,1,0,0,Rugby World Cup,Pool C,archive
+2019-09-22,Italy,Namibia,47,22,2019 Rugby World Cup,Hanazono Rugby Stadium,Higashiosaka,Japan,True,True,6,5,0,0,0,1,3,2,1,0,0,0,Rugby World Cup,Pool B,archive
+2019-09-22,Ireland,Scotland,27,3,2019 Rugby World Cup,International Stadium Yokohama,Yokohama,Japan,True,True,4,2,1,0,0,0,0,0,1,0,0,0,Rugby World Cup,Pool A,archive
+2019-09-22,England,Tonga,35,3,2019 Rugby World Cup,Sapporo Dome,Sapporo,Japan,True,True,4,3,3,0,0,0,0,0,1,0,0,0,Rugby World Cup,Pool C,archive
+2019-09-23,Georgia,Wales,14,43,2019 Rugby World Cup,Toyota Stadium,Toyota,Japan,True,True,2,2,0,0,0,0,6,5,1,0,0,0,Rugby World Cup,Pool D,archive
+2019-09-24,Russia,Samoa,9,34,2019 Rugby World Cup,Kumagaya Rugby Stadium,Kumagaya,Japan,True,True,0,0,2,1,0,0,6,2,0,0,0,0,Rugby World Cup,Pool A,archive
+2019-09-25,Fiji,Uruguay,27,30,2019 Rugby World Cup,Kamaishi Recovery Memorial Stadium,Kamaishi,Japan,True,True,5,1,0,0,0,0,3,3,3,0,0,0,Rugby World Cup,Pool D,archive
+2019-09-26,England,USA,45,7,2019 Rugby World Cup,Kobe Misaki Stadium,Kobe,Japan,True,True,7,5,0,0,0,0,1,1,0,0,0,0,Rugby World Cup,Pool C,archive
+2019-09-26,Canada,Italy,7,48,2019 Rugby World Cup,Fukuoka Hakatanomori Stadium,Fukuoka,Japan,True,True,1,1,0,0,0,0,6,4,1,0,0,1,Rugby World Cup,Pool B,archive
+2019-09-28,Namibia,South Africa,3,57,2019 Rugby World Cup,Toyota Stadium,Toyota,Japan,True,True,0,0,1,0,0,0,9,6,0,0,0,0,Rugby World Cup,Pool B,archive
 2019-09-28,Japan,Ireland,19,12,2019 Rugby World Cup,Ecopa Stadium,Fukuroi,Japan,False,True,1,1,4,0,0,0,2,1,0,0,0,0,Rugby World Cup,Pool A,espn
-2019-09-28,Argentina,Tonga,28,12,2019 Rugby World Cup,Osaka,,,True,True,4,4,0,0,0,0,2,1,0,0,0,0,Rugby World Cup,Pool C,espn
-2019-09-29,Georgia,Uruguay,33,7,2019 Rugby World Cup,Kumagaya,,,True,True,5,4,0,0,0,0,1,1,0,0,0,0,Rugby World Cup,Pool D,espn
-2019-09-29,Australia,Wales,25,29,2019 Rugby World Cup,Tokyo,,,True,True,3,2,2,0,0,0,2,2,3,2,0,0,Rugby World Cup,Pool D,espn
-2019-09-30,Samoa,Scotland,0,34,2019 Rugby World Cup,Kobe,,,True,True,0,0,0,0,0,0,2,2,1,1,0,2,Rugby World Cup,Pool A,espn
-2019-10-02,France,USA,33,9,2019 Rugby World Cup,Fukuoka,,,True,True,5,4,0,0,0,0,0,0,3,0,0,0,Rugby World Cup,Pool C,espn
-2019-10-02,Canada,New Zealand,0,63,2019 Rugby World Cup,Oita,,,True,True,0,0,0,0,0,0,8,8,0,0,0,1,Rugby World Cup,Pool B,espn
-2019-10-03,Ireland,Russia,35,0,2019 Rugby World Cup,Kobe,,,True,True,5,5,0,0,0,0,0,0,0,0,0,0,Rugby World Cup,Pool A,espn
-2019-10-03,Fiji,Georgia,45,10,2019 Rugby World Cup,Osaka,,,True,True,7,5,0,0,0,0,1,1,1,0,0,0,Rugby World Cup,Pool D,espn
-2019-10-04,Italy,South Africa,3,49,2019 Rugby World Cup,Shizuoka,,,True,True,0,0,1,0,0,0,7,4,2,0,0,0,Rugby World Cup,Pool B,espn
+2019-09-28,Argentina,Tonga,28,12,2019 Rugby World Cup,Hanazono Rugby Stadium,Higashiosaka,Japan,True,True,4,4,0,0,0,0,2,1,0,0,0,0,Rugby World Cup,Pool C,archive
+2019-09-29,Georgia,Uruguay,33,7,2019 Rugby World Cup,Kumagaya Rugby Stadium,Kumagaya,Japan,True,True,5,4,0,0,0,0,1,1,0,0,0,0,Rugby World Cup,Pool D,archive
+2019-09-29,Australia,Wales,25,29,2019 Rugby World Cup,Tokyo Stadium,Chofu,Japan,True,True,3,2,2,0,0,0,2,2,3,2,0,0,Rugby World Cup,Pool D,archive
+2019-09-30,Samoa,Scotland,0,34,2019 Rugby World Cup,Kobe Misaki Stadium,Kobe,Japan,True,True,0,0,0,0,0,0,2,2,1,1,0,2,Rugby World Cup,Pool A,archive
+2019-10-02,France,USA,33,9,2019 Rugby World Cup,Fukuoka Hakatanomori Stadium,Fukuoka,Japan,True,True,5,4,0,0,0,0,0,0,3,0,0,0,Rugby World Cup,Pool C,archive
+2019-10-02,Canada,New Zealand,0,63,2019 Rugby World Cup,Oita Stadium,Oita,Japan,True,True,0,0,0,0,0,0,8,8,0,0,0,1,Rugby World Cup,Pool B,archive
+2019-10-03,Ireland,Russia,35,0,2019 Rugby World Cup,Kobe Misaki Stadium,Kobe,Japan,True,True,5,5,0,0,0,0,0,0,0,0,0,0,Rugby World Cup,Pool A,archive
+2019-10-03,Fiji,Georgia,45,10,2019 Rugby World Cup,Hanazono Rugby Stadium,Higashiosaka,Japan,True,True,7,5,0,0,0,0,1,1,1,0,0,0,Rugby World Cup,Pool D,archive
+2019-10-04,Italy,South Africa,3,49,2019 Rugby World Cup,Ecopa Stadium,Fukuroi,Japan,True,True,0,0,1,0,0,0,7,4,2,0,0,0,Rugby World Cup,Pool B,archive
 2019-10-05,Japan,Samoa,38,19,2019 Rugby World Cup,Toyota Stadium,Toyota,Japan,False,True,4,3,4,0,0,0,1,1,4,0,0,0,Rugby World Cup,Pool A,espn
-2019-10-05,Australia,Uruguay,45,10,2019 Rugby World Cup,Oita,,,True,True,7,5,0,0,0,0,1,1,1,0,0,0,Rugby World Cup,Pool D,espn
-2019-10-05,Argentina,England,10,39,2019 Rugby World Cup,Tokyo,,,True,True,1,1,1,0,0,0,6,3,1,0,0,0,Rugby World Cup,Pool C,espn
-2019-10-06,Namibia,New Zealand,9,71,2019 Rugby World Cup,Tokyo,,,True,True,0,0,3,0,0,0,11,8,0,0,0,0,Rugby World Cup,Pool B,espn
-2019-10-06,France,Tonga,23,21,2019 Rugby World Cup,Kumamoto,,,True,True,2,2,3,0,0,0,3,3,0,0,0,0,Rugby World Cup,Pool C,espn
-2019-10-08,Canada,South Africa,7,66,2019 Rugby World Cup,Kobe,,,True,True,1,1,0,0,0,0,10,8,0,0,0,0,Rugby World Cup,Pool B,espn
-2019-10-09,Russia,Scotland,0,61,2019 Rugby World Cup,Shizuoka,,,True,True,0,0,0,0,0,0,9,8,0,0,0,0,Rugby World Cup,Pool A,espn
-2019-10-09,Fiji,Wales,17,29,2019 Rugby World Cup,Oita,,,True,True,2,0,0,0,0,1,4,3,1,0,0,0,Rugby World Cup,Pool D,espn
-2019-10-09,Argentina,USA,47,17,2019 Rugby World Cup,Kumagaya,,,True,True,7,6,0,0,0,0,3,1,0,0,0,0,Rugby World Cup,Pool C,espn
-2019-10-11,Australia,Georgia,27,8,2019 Rugby World Cup,Shizuoka,,,True,True,4,2,1,0,0,0,1,0,1,0,0,0,Rugby World Cup,Pool D,espn
-2019-10-12,Ireland,Samoa,47,5,2019 Rugby World Cup,Fukuoka,,,True,True,7,6,0,0,0,0,1,0,0,0,0,0,Rugby World Cup,Pool A,espn
-2019-10-13,Uruguay,Wales,13,35,2019 Rugby World Cup,Kumamoto,,,True,True,1,1,2,0,0,0,4,4,0,0,0,1,Rugby World Cup,Pool D,espn
-2019-10-13,Tonga,USA,31,19,2019 Rugby World Cup,Osaka,,,True,True,4,4,1,0,0,0,3,2,0,0,0,0,Rugby World Cup,Pool C,espn
+2019-10-05,Australia,Uruguay,45,10,2019 Rugby World Cup,Oita Stadium,Oita,Japan,True,True,7,5,0,0,0,0,1,1,1,0,0,0,Rugby World Cup,Pool D,archive
+2019-10-05,Argentina,England,10,39,2019 Rugby World Cup,Tokyo Stadium,Chofu,Japan,True,True,1,1,1,0,0,0,6,3,1,0,0,0,Rugby World Cup,Pool C,archive
+2019-10-06,Namibia,New Zealand,9,71,2019 Rugby World Cup,Tokyo Stadium,Chofu,Japan,True,True,0,0,3,0,0,0,11,8,0,0,0,0,Rugby World Cup,Pool B,archive
+2019-10-06,France,Tonga,23,21,2019 Rugby World Cup,EGAO Kenko Stadium,Kumamoto,Japan,True,True,2,2,3,0,0,0,3,3,0,0,0,0,Rugby World Cup,Pool C,archive
+2019-10-08,Canada,South Africa,7,66,2019 Rugby World Cup,Kobe Misaki Stadium,Kobe,Japan,True,True,1,1,0,0,0,0,10,8,0,0,0,0,Rugby World Cup,Pool B,archive
+2019-10-09,Russia,Scotland,0,61,2019 Rugby World Cup,Ecopa Stadium,Fukuroi,Japan,True,True,0,0,0,0,0,0,9,8,0,0,0,0,Rugby World Cup,Pool A,archive
+2019-10-09,Fiji,Wales,17,29,2019 Rugby World Cup,Oita Stadium,Oita,Japan,True,True,2,0,0,0,0,1,4,3,1,0,0,0,Rugby World Cup,Pool D,archive
+2019-10-09,Argentina,USA,47,17,2019 Rugby World Cup,Kumagaya Rugby Stadium,Kumagaya,Japan,True,True,7,6,0,0,0,0,3,1,0,0,0,0,Rugby World Cup,Pool C,archive
+2019-10-11,Australia,Georgia,27,8,2019 Rugby World Cup,Ecopa Stadium,Fukuroi,Japan,True,True,4,2,1,0,0,0,1,0,1,0,0,0,Rugby World Cup,Pool D,archive
+2019-10-12,Ireland,Samoa,47,5,2019 Rugby World Cup,Fukuoka Hakatanomori Stadium,Fukuoka,Japan,True,True,7,6,0,0,0,0,1,0,0,0,0,0,Rugby World Cup,Pool A,archive
+2019-10-13,Uruguay,Wales,13,35,2019 Rugby World Cup,EGAO Kenko Stadium,Kumamoto,Japan,True,True,1,1,2,0,0,0,4,4,0,0,0,1,Rugby World Cup,Pool D,archive
+2019-10-13,Tonga,USA,31,19,2019 Rugby World Cup,Hanazono Rugby Stadium,Higashiosaka,Japan,True,True,4,4,1,0,0,0,3,2,0,0,0,0,Rugby World Cup,Pool C,archive
 2019-10-13,Japan,Scotland,28,21,2019 Rugby World Cup,International Stadium Yokohama,Yokohama,Japan,False,True,4,4,0,0,0,0,3,3,0,0,0,0,Rugby World Cup,Pool A,espn
-2019-10-19,Ireland,New Zealand,14,46,2019 Rugby World Cup,Tokyo,,,True,True,1,1,0,0,0,1,7,4,1,0,0,0,Rugby World Cup,quarter,espn
-2019-10-19,Australia,England,16,40,2019 Rugby World Cup,Oita,,,True,True,1,1,3,0,0,0,4,4,4,0,0,0,Rugby World Cup,quarter,espn
-2019-10-20,Japan,South Africa,3,26,2019 Rugby World Cup,Tokyo Stadium,Chofu,Japan,False,True,0,0,1,0,0,0,3,1,3,0,0,0,Rugby World Cup,quarter,espn
-2019-10-20,France,Wales,19,20,2019 Rugby World Cup,Oita,,,True,True,3,2,0,0,0,0,2,2,2,0,0,0,Rugby World Cup,quarter,espn
-2019-10-26,England,New Zealand,19,7,2019 Rugby World Cup,Yokohama,,,True,True,1,1,4,0,0,0,1,1,0,0,0,0,Rugby World Cup,semi-final,espn
-2019-10-27,South Africa,Wales,19,16,2019 Rugby World Cup,Yokohama,,,True,True,1,1,4,0,0,0,1,1,3,0,0,0,Rugby World Cup,semi-final,espn
-2019-11-01,New Zealand,Wales,40,17,2019 Rugby World Cup,Tokyo,,,True,True,6,5,0,0,0,0,2,2,1,0,0,0,Rugby World Cup,3rd place play-off,espn
-2019-11-02,England,South Africa,12,32,2019 Rugby World Cup,Yokohama,,,True,True,0,0,4,0,0,0,2,2,6,0,0,0,Rugby World Cup,final,espn
+2019-10-19,Ireland,New Zealand,14,46,2019 Rugby World Cup,Tokyo Stadium,Chofu,Japan,True,True,1,1,0,0,0,1,7,4,1,0,0,0,Rugby World Cup,quarter,archive
+2019-10-19,Australia,England,16,40,2019 Rugby World Cup,Oita Stadium,Oita,Japan,True,True,1,1,3,0,0,0,4,4,4,0,0,0,Rugby World Cup,quarter,archive
+2019-10-20,Japan,South Africa,3,26,2019 Rugby World Cup,Tokyo Stadium,Chofu,Japan,False,True,0,0,1,0,0,0,3,1,3,0,0,0,Rugby World Cup,quarter,archive
+2019-10-20,France,Wales,19,20,2019 Rugby World Cup,Oita Stadium,Oita,Japan,True,True,3,2,0,0,0,0,2,2,2,0,0,0,Rugby World Cup,quarter,archive
+2019-10-26,England,New Zealand,19,7,2019 Rugby World Cup,International Stadium Yokohama,Yokohama,Japan,True,True,1,1,4,0,0,0,1,1,0,0,0,0,Rugby World Cup,semi-final,archive
+2019-10-27,South Africa,Wales,19,16,2019 Rugby World Cup,International Stadium Yokohama,Yokohama,Japan,True,True,1,1,4,0,0,0,1,1,3,0,0,0,Rugby World Cup,semi-final,archive
+2019-11-01,New Zealand,Wales,40,17,2019 Rugby World Cup,Tokyo Stadium,Chofu,Japan,True,True,6,5,0,0,0,0,2,2,1,0,0,0,Rugby World Cup,3rd place play-off,archive
+2019-11-02,England,South Africa,12,32,2019 Rugby World Cup,International Stadium Yokohama,Yokohama,Japan,True,True,0,0,4,0,0,0,2,2,6,0,0,0,Rugby World Cup,final,archive
 2019-11-16,Chile,Portugal,18,23,,,,,False,False,,,,,,,,,,,,,,,
 2019-11-23,Spain,Hong Kong,29,7,,,,,False,False,,,,,,,,,,,,,,,
 2020-02-01,Wales,Italy,42,0,2020 Six Nations Championship,Principality Stadium,Cardiff,Wales,False,False,5,4,3,0,0,0,0,0,0,0,0,0,Six Nations,,archive
@@ -4489,11 +4489,11 @@ date,home_team,away_team,home_score,away_score,competition,stadium,city,country,
 2021-03-26,France,Scotland,23,27,2021 Six Nations Championship,Stade de France,Saint-Denis,France,False,False,3,1,2,0,0,0,3,3,2,0,0,0,,,archive
 2021-03-27,Portugal,Spain,43,28,2021 Rugby Europe Championship,CAR Rugby do Jamor,Lisbon,Portugal,False,False,6,5,1,0,0,0,4,4,0,0,0,0,,,archive
 2021-03-28,Georgia,Romania,28,17,2021 Rugby Europe Championship,Mikheil Meskhi Stadium,Tbilisi,Georgia,False,False,2,1,2,1,0,1,2,2,1,0,0,0,,,archive
-2021-07-02,South Africa,Georgia,40,9,,,,,False,False,,,,,,,,,,,,,,,
+2021-07-02,South Africa,Georgia,40,9,2021 Summer Internationals,Loftus Versfeld,Pretoria,South Africa,False,False,6,5,0,0,0,0,0,0,3,0,0,0,,,archive
 2021-07-03,Wales,Canada,68,12,2021 Summer Internationals,Principality Stadium,Cardiff,Wales,False,False,10,9,0,0,0,0,2,1,0,0,0,0,,,archive
 2021-07-03,Romania,Argentina,17,24,2021 Summer Internationals,Stadionul National Arcul de Triumf,Bucharest,Romania,False,False,1,0,4,0,0,0,3,1,0,0,0,1,,,archive
 2021-07-03,New Zealand,Tonga,102,0,2021 Steinlager Series,Mount Smart Stadium,Auckland,New Zealand,False,False,16,11,0,0,0,0,0,0,0,0,0,0,,,archive
-2021-07-03,Ivory Coast,Namibia,24,13,,,,,False,False,,,,,,,,,,,,,,,
+2021-07-03,Ivory Coast,Namibia,24,13,2021 Rugby Africa Cup,Stade Excellence Alassane Ouattara,Grand-Bassam,Côte d'Ivoire,False,False,2,2,1,0,0,1,2,0,1,0,0,0,,,archive
 2021-07-03,Ireland,Japan,39,31,2021 Vodafone Summer Series,Aviva Stadium,Dublin,Ireland,False,False,5,4,2,0,0,0,4,4,1,0,0,0,,,archive
 2021-07-04,England,USA,43,29,2021 Summer Internationals,Twickenham,London,England,False,False,7,4,0,0,0,0,4,3,1,0,0,0,,,archive
 2021-07-07,Australia,France,23,21,2021 France tour of Australia,Suncorp Stadium,Brisbane,Australia,False,False,2,2,3,0,0,0,2,1,3,0,0,0,,,archive
@@ -4508,7 +4508,7 @@ date,home_team,away_team,home_score,away_score,competition,stadium,city,country,
 2021-07-17,Russia,Portugal,26,49,2021 Rugby Europe Championship,Nizhny Novgorod Stadium,Nizhny Novgorod,Russia,False,False,4,3,0,0,0,0,5,4,3,0,0,1,,,archive
 2021-07-17,New Zealand,Fiji,60,13,2021 Steinlager Series,Waikato Stadium,Hamilton,New Zealand,False,False,9,6,1,0,0,0,1,1,2,0,0,0,,,archive
 2021-07-17,Australia,France,33,30,2021 France tour of Australia,Suncorp Stadium,Brisbane,Australia,False,False,3,3,4,0,0,0,3,3,3,0,0,0,,,archive
-2021-07-18,Uruguay,Chile,15,10,,,,,False,False,,,,,,,,,,,,,,,
+2021-07-18,Uruguay,Chile,15,10,2021 Men's Rugby World Cup Qualifying,Estadio Charrúa,Montevideo,Uruguay,False,False,2,1,1,0,0,0,1,1,1,0,0,0,,,archive
 2021-08-07,New Zealand,Australia,33,25,2021 Bledisloe Cup,Eden Park,Auckland,New Zealand,False,False,4,2,3,0,0,0,4,1,1,0,0,0,,,archive
 2021-08-14,South Africa,Argentina,32,12,2021 Rugby Championship,Nelson Mandela Bay Stadium,Port Elizabeth,South Africa,False,False,3,1,5,0,0,0,0,0,4,0,0,0,,,archive
 2021-08-14,New Zealand,Australia,57,22,2021 Rugby Championship,Eden Park,Auckland,New Zealand,False,False,8,7,1,0,0,0,3,2,1,0,0,0,,,archive
@@ -4580,10 +4580,10 @@ date,home_team,away_team,home_score,away_score,competition,stadium,city,country,
 2022-03-19,Ireland,Scotland,26,5,2022 Six Nations Championship,Aviva Stadium,Dublin,Ireland,False,False,4,3,0,0,0,0,1,0,0,0,0,0,,,archive
 2022-03-19,France,England,25,13,2022 Six Nations Championship,Stade de France,Saint-Denis,France,False,False,3,2,2,0,0,0,1,1,2,0,0,0,,,archive
 2022-03-20,Georgia,Spain,49,15,2022 Rugby Europe Championship,Dinamo Arena,Tbilisi,Georgia,False,False,6,5,2,1,0,0,2,1,1,0,0,0,,,archive
-2022-06-18,Japan,Uruguay,34,15,,Prince Chichibu Memorial Ground,Tokyo,Japan,False,False,,,,,,,,,,,,,,,
+2022-06-18,Japan,Uruguay,34,15,2022 Lipovitan D Challenge Cup,Prince Chichibu Memorial Ground,Tokyo,Japan,False,False,5,3,1,0,0,0,2,1,1,0,0,0,,,archive
 2022-06-25,Portugal,Italy,31,38,2022 Men's Internationals,Estadio do Restelo,Lisbon,Portugal,False,False,3,3,1,0,0,1,5,3,0,0,0,1,,,archive
-2022-06-25,Japan,Uruguay,43,7,,Mikuni World Stadium Kitakyushu,Kitakyushu,Japan,False,False,,,,,,,,,,,,,,,
-2022-07-01,Zimbabwe,Ivory Coast,38,11,,,,,False,False,,,,,,,,,,,,,,,
+2022-06-25,Japan,Uruguay,43,7,2022 Lipovitan D Challenge Cup,Mikuni World Stadium Kitakyushu,Kitakyushu,Japan,False,False,5,1,3,0,0,1,1,1,0,0,0,0,,,archive
+2022-07-01,Zimbabwe,Ivory Coast,38,11,2022 Rugby Africa Cup,Stade Pierre-Delort,Marseille,France,True,False,5,2,3,0,0,0,1,0,2,0,0,0,,,archive
 2022-07-01,Romania,Italy,13,45,2022 Men's Internationals,Stadionul National Arcul de Triumf,Bucharest,Romania,False,False,1,1,2,0,0,0,7,5,0,0,0,0,,,archive
 2022-07-02,South Africa,Wales,32,29,2022 Wales tour of South Africa,Loftus Versfeld,Pretoria,South Africa,False,False,3,2,2,0,0,1,3,1,3,1,0,0,,,archive
 2022-07-02,New Zealand,Ireland,42,19,2022 Ireland tour of New Zealand,Eden Park,Auckland,New Zealand,False,False,6,6,0,0,0,0,3,2,0,0,0,0,,,archive
@@ -4591,25 +4591,25 @@ date,home_team,away_team,home_score,away_score,competition,stadium,city,country,
 2022-07-02,Fiji,Tonga,36,0,2022 Pacific Nations Cup,ANZ Stadium,Suva,Fiji,False,False,5,4,1,0,0,0,0,0,0,0,0,0,,,archive
 2022-07-02,Australia,England,30,28,2022 England tour of Australia,Optus Stadium,Perth,Australia,False,False,3,3,3,0,0,0,3,2,3,0,0,0,,,archive
 2022-07-02,Argentina,Scotland,26,18,2022 Scotland tour of Argentina,Estadio 23 de Agosto,San Salvador de Jujuy,Argentina,False,False,3,1,3,0,0,0,2,1,2,0,0,0,,,archive
-2022-07-06,Namibia,Zimbabwe,34,19,,,,,False,False,,,,,,,,,,,,,,,
+2022-07-06,Namibia,Zimbabwe,34,19,2022 Rugby Africa Cup,Stade Maurice-David,Aix-en-Provence,France,True,False,4,2,1,0,0,1,3,2,0,0,0,0,,,archive
 2022-07-09,South Africa,Wales,12,13,2022 Wales tour of South Africa,Free State Stadium,Bloemfontein,South Africa,False,False,0,0,4,0,0,0,1,1,2,0,0,0,,,archive
 2022-07-09,Samoa,Tonga,34,18,2022 Pacific Nations Cup,Churchill Park,Lautoka,Fiji,True,False,5,3,1,0,0,0,2,1,2,0,0,0,,,archive
 2022-07-09,New Zealand,Ireland,12,23,2022 Ireland tour of New Zealand,Forsyth Barr Stadium,Dunedin,New Zealand,False,False,2,1,0,0,0,0,2,2,3,0,0,0,,,archive
 2022-07-09,Japan,France,15,20,2022 Lipovitan D Challenge Cup,National Stadium,Tokyo,Japan,False,False,2,1,1,0,0,0,2,2,2,0,0,0,,,archive
-2022-07-09,Chile,USA,21,22,,,,,False,False,,,,,,,,,,,,,,,
+2022-07-09,Chile,USA,21,22,2023 Rugby World Cup qualification - Americas 2 play-off,Estadio Santa Laura Universidad SEK,Santiago,Chile,False,False,2,1,3,0,0,0,3,2,1,0,0,0,,,archive
 2022-07-09,Australia,England,17,25,2022 England tour of Australia,Suncorp Stadium,Brisbane,Australia,False,False,2,2,1,0,0,0,1,1,6,0,0,0,,,archive
 2022-07-09,Argentina,Scotland,6,29,2022 Scotland tour of Argentina,Estadio Padre Ernesto Martearena,Salta,Argentina,False,False,0,0,2,0,0,0,4,3,1,0,0,0,,,archive
-2022-07-10,Uruguay,Romania,22,30,,,,,False,False,,,,,,,,,,,,,,,
+2022-07-10,Uruguay,Romania,22,30,2022 Men's Internationals,Estadio Charrúa,Montevideo,Uruguay,False,False,3,2,1,0,0,0,3,3,3,0,0,0,,,archive
 2022-07-10,Georgia,Italy,28,19,2022 Men's Internationals,Adjarabet Arena,Batumi,Georgia,False,False,3,2,3,0,0,0,1,1,4,0,0,0,,,archive
-2022-07-10,Canada,Spain,34,57,,,,,False,False,,,,,,,,,,,,,,,
-2022-07-16,USA,Chile,29,31,,,,,False,False,,,,,,,,,,,,,,,
-2022-07-16,Uruguay,Romania,26,20,,,,,False,False,,,,,,,,,,,,,,,
+2022-07-10,Canada,Spain,34,57,2022 Men's Internationals,TD Place Stadium,Ottawa,Canada,False,False,4,4,2,0,0,0,9,6,0,0,0,0,,,archive
+2022-07-16,USA,Chile,29,31,2023 Rugby World Cup qualification - Americas 2 play-off,Infinity Park,Glendale,United States,False,False,4,3,1,0,0,0,4,4,1,0,0,0,,,archive
 2022-07-16,South Africa,Wales,30,14,2022 Wales tour of South Africa,Cape Town Stadium,Cape Town,South Africa,False,False,3,3,3,0,0,0,1,0,3,0,0,0,,,archive
 2022-07-16,New Zealand,Ireland,22,32,2022 Ireland tour of New Zealand,Sky Stadium,Wellington,New Zealand,False,False,3,2,1,0,0,0,4,3,2,0,0,0,,,archive
-2022-07-16,Georgia,Portugal,23,14,,,,,False,False,,,,,,,,,,,,,,,
+2022-07-16,Georgia,Portugal,23,14,2022 Men's Internationals,Aia Arena,Kutaisi,Georgia,False,False,2,2,3,0,0,0,1,0,3,0,0,0,,,archive
 2022-07-16,Fiji,Samoa,20,23,2022 Pacific Nations Cup,Churchill Park,Lautoka,Fiji,False,False,2,2,2,0,0,0,2,2,3,0,0,0,,,archive
 2022-07-16,Australia,England,17,21,2022 England tour of Australia,Sydney Cricket Ground,Sydney,Australia,False,False,2,2,1,0,0,0,2,1,3,0,0,0,,,archive
 2022-07-16,Argentina,Scotland,34,31,2022 Scotland tour of Argentina,Estadio Único Madre de Ciudades,Santiago del Estero,Argentina,False,False,4,4,2,0,0,0,4,4,1,0,0,0,,,archive
+2022-07-17,Uruguay,Romania,26,20,2022 Men's Internationals,Estadio Charrúa,Montevideo,Uruguay,False,False,4,3,0,0,0,0,1,1,2,0,0,1,,,archive
 2022-07-23,Tonga,Hong Kong,44,22,2023 Rugby World Cup qualification - Asia/Pacific play-off,Sunshine Coast Stadium,Kawana Waters,Australia,True,False,6,4,2,0,0,0,3,2,1,0,0,0,,,archive
 2022-08-06,South Africa,New Zealand,26,10,2022 Rugby Championship,Mbombela Stadium,Mbombela,South Africa,False,False,2,2,3,1,0,0,1,1,1,0,0,0,,,archive
 2022-08-06,Argentina,Australia,26,41,2022 Rugby Championship,Estadio Malvinas Argentinas,Mendoza,Argentina,False,False,2,2,4,0,0,0,4,4,2,0,0,1,,,archive
@@ -4664,111 +4664,111 @@ date,home_team,away_team,home_score,away_score,competition,stadium,city,country,
 2023-02-11,Scotland,Wales,35,7,2023 Six Nations Championship,Murrayfield,Edinburgh,Scotland,False,False,5,2,2,0,0,0,1,1,0,0,0,0,,,archive
 2023-02-11,Ireland,France,32,19,2023 Six Nations Championship,Aviva Stadium,Dublin,Ireland,False,False,4,3,2,0,0,0,1,1,3,1,0,0,,,archive
 2023-02-12,England,Italy,31,14,2023 Six Nations Championship,Twickenham,London,England,False,False,4,2,0,0,0,1,2,2,0,0,0,0,,,archive
-2023-02-18,Spain,Georgia,3,41,,,,,False,False,,,,,,,,,,,,,,,
-2023-02-19,Portugal,Romania,38,20,,,,,False,False,,,,,,,,,,,,,,,
+2023-02-18,Spain,Georgia,3,41,2023 Rugby Europe Championship,Estadio El Malecón,Torrelavega,Spain,False,False,0,0,1,0,0,0,7,3,0,0,0,0,,,archive
+2023-02-19,Portugal,Romania,38,20,2023 Rugby Europe Championship,Estadio do Restelo,Lisbon,Portugal,False,False,5,5,1,0,0,0,2,2,2,0,0,0,,,archive
 2023-02-25,Wales,England,10,20,2023 Six Nations Championship,Principality Stadium,Cardiff,Wales,False,False,1,1,1,0,0,0,3,1,1,0,0,0,,,archive
 2023-02-25,Italy,Ireland,20,34,2023 Six Nations Championship,Stadio Olimpico,Rome,Italy,False,False,2,2,2,0,0,0,5,3,1,0,0,0,,,archive
 2023-02-26,France,Scotland,32,21,2023 Six Nations Championship,Stade de France,Saint-Denis,France,False,False,4,3,2,0,0,0,3,3,0,0,0,0,,,archive
-2023-03-04,Portugal,Spain,27,10,,,,,False,False,,,,,,,,,,,,,,,
-2023-03-05,Georgia,Romania,31,7,,,,,False,False,,,,,,,,,,,,,,,
+2023-03-04,Portugal,Spain,27,10,2023 Rugby Europe Championship,Estadio do Restelo,Lisbon,Portugal,False,False,3,3,2,0,0,0,1,1,1,0,0,0,,,archive
+2023-03-05,Georgia,Romania,31,7,2023 Rugby Europe Championship,Avchala Stadium,Tbilisi,Georgia,False,False,3,3,1,0,0,1,1,1,0,0,0,0,,,archive
 2023-03-11,Italy,Wales,17,29,2023 Six Nations Championship,Stadio Olimpico,Rome,Italy,False,False,2,2,1,0,0,0,3,2,1,0,0,1,,,archive
 2023-03-11,England,France,10,53,2023 Six Nations Championship,Twickenham,London,England,False,False,1,1,1,0,0,0,7,6,2,0,0,0,,,archive
 2023-03-12,Scotland,Ireland,7,22,2023 Six Nations Championship,Murrayfield,Edinburgh,Scotland,False,False,1,1,0,0,0,0,3,2,1,0,0,0,,,archive
 2023-03-18,Scotland,Italy,26,14,2023 Six Nations Championship,Murrayfield,Edinburgh,Scotland,False,False,4,3,0,0,0,0,1,0,3,0,0,0,,,archive
 2023-03-18,Ireland,England,29,16,2023 Six Nations Championship,Aviva Stadium,Dublin,Ireland,False,False,4,3,1,0,0,0,1,1,3,0,0,0,,,archive
 2023-03-18,France,Wales,41,28,2023 Six Nations Championship,Stade de France,Saint-Denis,France,False,False,5,5,2,0,0,0,4,4,0,0,0,0,,,archive
-2023-03-19,Romania,Spain,31,25,,,,,False,False,,,,,,,,,,,,,,,
-2023-03-19,Georgia,Portugal,38,11,,,,,False,False,,,,,,,,,,,,,,,
-2023-07-08,South Africa,Australia,43,12,,,,,False,False,,,,,,,,,,,,,,,
-2023-07-08,Argentina,New Zealand,12,41,,,,,False,False,,,,,,,,,,,,,,,
-2023-07-15,New Zealand,South Africa,35,20,,,,,False,False,,,,,,,,,,,,,,,
-2023-07-15,Australia,Argentina,31,34,,,,,False,False,,,,,,,,,,,,,,,
-2023-07-22,Japan,Samoa,22,24,,Sapporo Dome,Sapporo,Japan,False,False,,,,,,,,,,,,,,,
-2023-07-22,Fiji,Tonga,36,20,,,,,False,False,,,,,,,,,,,,,,,
-2023-07-29,Uruguay,Chile,26,25,,,,,False,False,,,,,,,,,,,,,,,
-2023-07-29,South Africa,Argentina,22,21,,,,,False,False,,,,,,,,,,,,,,,
-2023-07-29,Scotland,Italy,25,13,,,,,False,False,,,,,,,,,,,,,,,
-2023-07-29,Samoa,Fiji,19,33,,,,,False,False,,,,,,,,,,,,,,,
-2023-07-29,Japan,Tonga,21,16,,Hanazono Rugby Stadium,Higashiosaka,Japan,False,False,,,,,,,,,,,,,,,
-2023-07-29,Australia,New Zealand,7,38,,,,,False,False,,,,,,,,,,,,,,,
-2023-08-05,Wales,England,20,9,,,,,False,False,,,,,,,,,,,,,,,
-2023-08-05,Uruguay,Namibia,26,18,,,,,False,False,,,,,,,,,,,,,,,
-2023-08-05,Scotland,France,25,21,,,,,False,False,,,,,,,,,,,,,,,
-2023-08-05,Samoa,Tonga,34,9,,,,,False,False,,,,,,,,,,,,,,,
-2023-08-05,Romania,USA,17,31,,,,,False,False,,,,,,,,,,,,,,,
-2023-08-05,New Zealand,Australia,23,20,,,,,False,False,,,,,,,,,,,,,,,
-2023-08-05,Japan,Fiji,12,35,,Prince Chichibu Memorial Ground,Tokyo,Japan,False,False,,,,,,,,,,,,,,,
-2023-08-05,Ireland,Italy,33,17,,,,,False,False,,,,,,,,,,,,,,,
-2023-08-05,Argentina,South Africa,13,24,,,,,False,False,,,,,,,,,,,,,,,
-2023-08-10,Tonga,Canada,28,3,,,,,False,False,,,,,,,,,,,,,,,
-2023-08-12,Portugal,USA,46,20,,,,,False,False,6,3,1,0,0,1,1,1,2,0,0,1,,,archive
-2023-08-12,Georgia,Romania,56,6,,,,,False,False,,,,,,,,,,,,,,,
-2023-08-12,France,Scotland,30,27,,,,,False,False,,,,,,,,,,,,,,,
-2023-08-12,England,Wales,19,17,,,,,False,False,,,,,,,,,,,,,,,
-2023-08-12,Chile,Namibia,26,28,,,,,False,False,,,,,,,,,,,,,,,
-2023-08-15,Tonga,Canada,36,12,,,,,False,False,,,,,,,,,,,,,,,
-2023-08-19,Wales,South Africa,16,52,,,,,False,False,,,,,,,,,,,,,,,
-2023-08-19,Italy,Romania,57,7,,,,,False,False,,,,,,,,,,,,,,,
-2023-08-19,Ireland,England,29,10,,,,,False,False,,,,,,,,,,,,,,,
-2023-08-19,Georgia,USA,22,7,,,,,False,False,,,,,,,,,,,,,,,
-2023-08-19,France,Fiji,34,17,,,,,False,False,3,2,5,0,0,0,2,2,1,0,0,0,,,archive
-2023-08-25,New Zealand,South Africa,7,35,,,,,True,False,,,,,,,,,,,,,,,
-2023-08-26,Spain,Argentina,3,62,,,,,False,False,0,0,1,0,0,0,9,7,1,0,0,0,,,archive
-2023-08-26,Scotland,Georgia,33,6,,,,,False,False,,,,,,,,,,,,,,,
-2023-08-26,Italy,Japan,42,21,,,,,False,False,5,4,3,0,0,0,3,0,2,0,0,0,,,archive
-2023-08-26,Ireland,Samoa,17,13,,,,,False,False,,,,,,,,,,,,,,,
-2023-08-26,England,Fiji,22,30,,,,,False,False,,,,,,,,,,,,,,,
-2023-08-27,France,Australia,41,17,,,,,False,False,,,,,,,,,,,,,,,
-2023-09-08,France,New Zealand,27,13,Rugby World Cup 2023,,,,False,True,,,,,,,,,,,,,,,
-2023-09-09,Italy,Namibia,52,8,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-09-09,Ireland,Romania,82,8,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-09-09,England,Argentina,27,10,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-09-09,Australia,Georgia,35,15,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-09-10,Wales,Fiji,32,26,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-09-10,South Africa,Scotland,18,3,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-09-10,Japan,Chile,42,12,Rugby World Cup 2023,Stadium de Toulouse,Toulouse,France,True,True,,,,,,,,,,,,,,,
-2023-09-14,France,Uruguay,27,12,Rugby World Cup 2023,,,,False,True,,,,,,,,,,,,,,,
-2023-09-15,New Zealand,Namibia,71,3,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-09-16,Wales,Portugal,28,8,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-09-16,Samoa,Chile,43,10,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-09-16,Ireland,Tonga,59,16,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-09-17,South Africa,Romania,76,0,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-09-17,England,Japan,34,12,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-09-17,Australia,Fiji,15,22,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-09-20,Italy,Uruguay,38,17,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-09-21,France,Namibia,96,0,Rugby World Cup 2023,,,,False,True,,,,,,,,,,,,,,,
-2023-09-22,Argentina,Samoa,19,10,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-09-23,South Africa,Ireland,8,13,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-09-23,Georgia,Portugal,18,18,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-09-23,England,Chile,71,0,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-09-24,Wales,Australia,40,6,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-09-24,Scotland,Tonga,45,17,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-09-27,Uruguay,Namibia,36,26,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-09-28,Japan,Samoa,28,22,Rugby World Cup 2023,Stadium de Toulouse,Toulouse,France,True,True,,,,,,,,,,,,,,,
-2023-09-29,New Zealand,Italy,96,17,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-09-30,Scotland,Romania,84,0,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-09-30,Fiji,Georgia,17,12,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-09-30,Argentina,Chile,59,5,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-10-01,South Africa,Tonga,49,18,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-10-01,Australia,Portugal,34,14,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-10-05,New Zealand,Uruguay,73,0,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-10-06,France,Italy,60,7,Rugby World Cup 2023,,,,False,True,,,,,,,,,,,,,,,
-2023-10-07,Wales,Georgia,43,19,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-10-07,Ireland,Scotland,36,14,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-10-07,England,Samoa,18,17,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-10-08,Tonga,Romania,45,24,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-10-08,Japan,Argentina,27,39,Rugby World Cup 2023,Stade de la Beaujoire,Nantes,France,True,True,,,,,,,,,,,,,,,
-2023-10-08,Fiji,Portugal,23,24,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-10-14,Wales,Argentina,17,29,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-10-14,Ireland,New Zealand,24,28,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-10-15,France,South Africa,28,29,Rugby World Cup 2023,,,,False,True,,,,,,,,,,,,,,,
-2023-10-15,England,Fiji,30,24,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-10-20,Argentina,New Zealand,6,44,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-10-21,England,South Africa,15,16,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-10-27,Argentina,England,23,26,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-10-28,New Zealand,South Africa,11,12,Rugby World Cup 2023,,,,True,True,,,,,,,,,,,,,,,
-2023-11-11,Spain,Canada,42,20,2023 La Vila International Rugby Cup,Campo de El Pantano,Villajoyosa,Spain,False,False,,,,,,,,,,,,,,,
-2023-11-18,Spain,USA,12,42,2023 La Vila International Rugby Cup,Campo de El Pantano,Villajoyosa,Spain,False,False,,,,,,,,,,,,,,,
+2023-03-19,Romania,Spain,31,25,2023 Rugby Europe Championship,Estadio Nuevo Vivero,Badajoz,Spain,False,False,4,1,3,0,0,0,3,2,2,0,0,0,,,archive
+2023-03-19,Georgia,Portugal,38,11,2023 Rugby Europe Championship,Estadio Nuevo Vivero,Badajoz,Spain,True,False,6,4,0,0,0,0,1,0,2,0,0,0,,,archive
+2023-07-08,South Africa,Australia,43,12,2023 The Rugby Championship,Loftus Versfeld,Pretoria,South Africa,False,False,4,3,1,0,0,2,2,1,0,0,0,0,,,archive
+2023-07-08,Argentina,New Zealand,12,41,2023 The Rugby Championship,Estadio Malvinas Argentinas,Mendoza,Argentina,False,False,2,1,0,0,0,0,7,3,0,0,0,0,,,archive
+2023-07-15,New Zealand,South Africa,35,20,2023 The Rugby Championship,Mount Smart Stadium,Auckland,New Zealand,False,False,4,3,3,0,0,0,3,1,1,0,0,0,,,archive
+2023-07-15,Australia,Argentina,31,34,2023 The Rugby Championship,CommBank Stadium,Sydney,Australia,False,False,4,4,1,0,0,0,4,4,2,0,0,0,,,archive
+2023-07-22,Japan,Samoa,22,24,2023 Pacific Nations Series,Sapporo Dome,Sapporo,Japan,False,False,1,1,5,0,0,0,3,3,1,0,0,0,,,archive
+2023-07-22,Fiji,Tonga,36,20,2023 Pacific Nations Series,Churchill Park,Lautoka,Fiji,False,False,4,3,1,0,0,1,3,1,1,0,0,0,,,archive
+2023-07-29,Uruguay,Chile,26,25,2023 Men's Internationals,Estadio Charrúa,Montevideo,Uruguay,False,False,3,2,0,0,0,1,3,2,2,0,0,0,,,archive
+2023-07-29,South Africa,Argentina,22,21,2023 The Rugby Championship,Ellis Park,Johannesburg,South Africa,False,False,3,2,1,0,0,0,2,1,3,0,0,0,,,archive
+2023-07-29,Scotland,Italy,25,13,2023 Summer Nations Series,Murrayfield,Edinburgh,Scotland,False,False,3,2,2,0,0,0,1,1,2,0,0,0,,,archive
+2023-07-29,Samoa,Fiji,19,33,2023 Pacific Nations Series,Apia Park,Apia,Samoa,False,False,3,2,0,0,0,0,4,2,3,0,0,0,,,archive
+2023-07-29,Japan,Tonga,21,16,2023 Pacific Nations Series,Hanazono Rugby Stadium,Higashiosaka,Japan,False,False,3,0,2,0,0,0,2,0,2,0,0,0,,,archive
+2023-07-29,Australia,New Zealand,7,38,2023 The Rugby Championship,Melbourne Cricket Ground,Melbourne,Australia,False,False,1,1,0,0,0,0,6,4,0,0,0,0,,,archive
+2023-08-05,Wales,England,20,9,2023 Summer Nations Series,Principality Stadium,Cardiff,Wales,False,False,2,2,2,0,0,0,0,0,3,0,0,0,,,archive
+2023-08-05,Uruguay,Namibia,26,18,2023 Men's Internationals,Estadio Charrúa,Montevideo,Uruguay,False,False,4,3,0,0,0,0,3,0,1,0,0,0,,,archive
+2023-08-05,Scotland,France,25,21,2023 Summer Nations Series,Murrayfield,Edinburgh,Scotland,False,False,3,2,2,0,0,0,3,3,0,0,0,0,,,archive
+2023-08-05,Samoa,Tonga,34,9,2023 Pacific Nations Series,Apia Park,Apia,Samoa,False,False,4,4,2,0,0,0,0,0,3,0,0,0,,,archive
+2023-08-05,Romania,USA,17,31,2023 Men's Internationals,Stadionul National Arcul de Triumf,Bucharest,Romania,False,False,3,1,0,0,0,0,4,2,0,0,0,1,,,archive
+2023-08-05,New Zealand,Australia,23,20,2023 Bledisloe Cup,Forsyth Barr Stadium,Dunedin,New Zealand,False,False,2,2,3,0,0,0,2,2,2,0,0,0,,,archive
+2023-08-05,Japan,Fiji,12,35,2023 Pacific Nations Series,Prince Chichibu Memorial Ground,Tokyo,Japan,False,False,2,1,0,0,0,0,5,5,0,0,0,0,,,archive
+2023-08-05,Ireland,Italy,33,17,2023 Summer Nations Series,Aviva Stadium,Dublin,Ireland,False,False,5,4,0,0,0,0,2,2,1,0,0,0,,,archive
+2023-08-05,Argentina,South Africa,13,24,2023 Men's Internationals,Estadio José Amalfitani,Buenos Aires,Argentina,False,False,1,1,2,0,0,0,2,1,4,0,0,0,,,archive
+2023-08-10,Tonga,Canada,28,3,2023 Men's Internationals,Teufaiva Stadium,Nuku'alofa,Tonga,False,False,4,4,0,0,0,0,0,0,1,0,0,0,,,archive
+2023-08-12,Portugal,USA,46,20,2023 Men's Internationals,Estádio Algarve,Faro,Portugal,False,False,6,3,1,0,0,1,1,1,2,0,0,1,,,archive
+2023-08-12,Georgia,Romania,56,6,2023 Men's Internationals,Mikheil Meskhi Stadium,Tbilisi,Georgia,False,False,8,5,2,0,0,0,0,0,2,0,0,0,,,archive
+2023-08-12,France,Scotland,30,27,2023 Summer Nations Series,Stade Geoffroy-Guichard,St-Etienne,France,False,False,3,3,3,0,0,0,4,2,1,0,0,0,,,archive
+2023-08-12,England,Wales,19,17,2023 Summer Nations Series,Twickenham,London,England,False,False,1,1,4,0,0,0,1,1,1,0,0,1,,,archive
+2023-08-12,Chile,Namibia,26,28,2023 Men's Internationals,Estadio Elias Figueroa Brander,Valparaiso,Chile,False,False,4,3,0,0,0,0,4,4,0,0,0,0,,,archive
+2023-08-15,Tonga,Canada,36,12,2023 Men's Internationals,Teufaiva Stadium,Nuku'alofa,Tonga,False,False,6,3,0,0,0,0,2,1,0,0,0,0,,,archive
+2023-08-19,Wales,South Africa,16,52,2023 Summer Nations Series,Principality Stadium,Cardiff,Wales,False,False,1,1,3,0,0,0,7,5,0,0,0,1,,,archive
+2023-08-19,Italy,Romania,57,7,2023 Summer Nations Series,Stadio Riviera delle Palme,San Benedetto del Tronto,Italy,False,False,9,6,0,0,0,0,0,0,0,0,0,1,,,archive
+2023-08-19,Ireland,England,29,10,2023 Summer Nations Series,Aviva Stadium,Dublin,Ireland,False,False,5,2,0,0,0,0,1,1,1,0,0,0,,,archive
+2023-08-19,Georgia,USA,22,7,2023 Men's Internationals,Mikheil Meskhi Stadium,Tbilisi,Georgia,False,False,3,2,1,0,0,0,1,1,0,0,0,0,,,archive
+2023-08-19,France,Fiji,34,17,2023 Summer Nations Series,Stade de la Beaujoire,Nantes,France,False,False,3,2,5,0,0,0,2,2,1,0,0,0,,,archive
+2023-08-25,New Zealand,South Africa,7,35,2023 Men's Internationals,Twickenham,London,England,True,False,1,1,0,0,0,0,5,5,0,0,0,0,,,archive
+2023-08-26,Spain,Argentina,3,62,2023 Men's Internationals,Estadio Cívitas Metropolitano,Madrid,Spain,False,False,0,0,1,0,0,0,9,7,1,0,0,0,,,archive
+2023-08-26,Scotland,Georgia,33,6,2023 Summer Nations Series,Murrayfield,Edinburgh,Scotland,False,False,5,4,0,0,0,0,0,0,2,0,0,0,,,archive
+2023-08-26,Italy,Japan,42,21,2023 Summer Nations Series,Stadio Comunale di Monigo,Treviso,Italy,False,False,5,4,3,0,0,0,3,0,2,0,0,0,,,archive
+2023-08-26,Ireland,Samoa,17,13,2023 Summer Nations Series,Stade Jean Dauger,Bayonne,France,True,False,3,1,0,0,0,0,1,1,2,0,0,0,,,archive
+2023-08-26,England,Fiji,22,30,2023 Summer Nations Series,Twickenham,London,England,False,False,3,2,1,0,0,0,3,3,3,0,0,0,,,archive
+2023-08-27,France,Australia,41,17,2023 Summer Nations Series,Stade de France,Saint-Denis,France,False,False,4,3,5,0,0,0,3,1,0,0,0,0,,,archive
+2023-09-08,France,New Zealand,27,13,Rugby World Cup 2023,Stade de France,Saint-Denis,France,False,True,2,1,5,0,0,0,2,0,1,0,0,0,,,archive
+2023-09-09,Italy,Namibia,52,8,Rugby World Cup 2023,Stade Geoffroy-Guichard,St-Etienne,France,True,True,7,7,1,0,0,0,1,0,1,0,0,0,,,archive
+2023-09-09,Ireland,Romania,82,8,Rugby World Cup 2023,Stade Matmut-Atlantique,Bordeaux,France,True,True,12,11,0,0,0,0,1,0,1,0,0,0,,,archive
+2023-09-09,England,Argentina,27,10,Rugby World Cup 2023,Stade Velodrome,Marseille,France,True,True,0,0,6,3,0,0,1,1,1,0,0,0,,,archive
+2023-09-09,Australia,Georgia,35,15,Rugby World Cup 2023,Stade de France,Saint-Denis,France,True,True,4,3,3,0,0,0,2,1,1,0,0,0,,,archive
+2023-09-10,Wales,Fiji,32,26,Rugby World Cup 2023,Stade Matmut-Atlantique,Bordeaux,France,True,True,4,3,2,0,0,0,4,3,0,0,0,0,,,archive
+2023-09-10,South Africa,Scotland,18,3,Rugby World Cup 2023,Stade Velodrome,Marseille,France,True,True,2,1,2,0,0,0,0,0,1,0,0,0,,,archive
+2023-09-10,Japan,Chile,42,12,Rugby World Cup 2023,Stadium de Toulouse,Toulouse,France,True,True,6,6,0,0,0,0,2,1,0,0,0,0,,,archive
+2023-09-14,France,Uruguay,27,12,Rugby World Cup 2023,Decathlon Arena,Lille,France,False,True,3,3,2,0,0,0,2,1,0,0,0,0,,,archive
+2023-09-15,New Zealand,Namibia,71,3,Rugby World Cup 2023,Stadium de Toulouse,Toulouse,France,True,True,11,8,0,0,0,0,0,0,1,0,0,0,,,archive
+2023-09-16,Wales,Portugal,28,8,Rugby World Cup 2023,Stade de Nice,Nice,France,True,True,4,4,0,0,0,0,1,0,1,0,0,0,,,archive
+2023-09-16,Samoa,Chile,43,10,Rugby World Cup 2023,Stade Matmut-Atlantique,Bordeaux,France,True,True,5,3,4,0,0,0,1,1,1,0,0,0,,,archive
+2023-09-16,Ireland,Tonga,59,16,Rugby World Cup 2023,Stade de la Beaujoire,Nantes,France,True,True,8,8,1,0,0,0,1,1,3,0,0,0,,,archive
+2023-09-17,South Africa,Romania,76,0,Rugby World Cup 2023,Stade Matmut-Atlantique,Bordeaux,France,True,True,11,7,0,0,0,1,0,0,0,0,0,0,,,archive
+2023-09-17,England,Japan,34,12,Rugby World Cup 2023,Stade de Nice,Nice,France,True,True,4,4,2,0,0,0,0,0,4,0,0,0,,,archive
+2023-09-17,Australia,Fiji,15,22,Rugby World Cup 2023,Stade Geoffroy-Guichard,St-Etienne,France,True,True,2,1,1,0,0,0,1,1,5,0,0,0,,,archive
+2023-09-20,Italy,Uruguay,38,17,Rugby World Cup 2023,Stade de Nice,Nice,France,True,True,5,5,1,0,0,0,1,1,0,1,0,1,,,archive
+2023-09-21,France,Namibia,96,0,Rugby World Cup 2023,Stade Velodrome,Marseille,France,False,True,13,12,0,0,0,1,0,0,0,0,0,0,,,archive
+2023-09-22,Argentina,Samoa,19,10,Rugby World Cup 2023,Stade Geoffroy-Guichard,St-Etienne,France,True,True,1,1,4,0,0,0,1,1,1,0,0,0,,,archive
+2023-09-23,South Africa,Ireland,8,13,Rugby World Cup 2023,Stade de France,Saint-Denis,France,True,True,1,0,1,0,0,0,1,1,2,0,0,0,,,archive
+2023-09-23,Georgia,Portugal,18,18,Rugby World Cup 2023,Stadium de Toulouse,Toulouse,France,True,True,2,1,2,0,0,0,2,1,2,0,0,0,,,archive
+2023-09-23,England,Chile,71,0,Rugby World Cup 2023,Decathlon Arena,Lille,France,True,True,11,8,0,0,0,0,0,0,0,0,0,0,,,archive
+2023-09-24,Wales,Australia,40,6,Rugby World Cup 2023,Groupama Stadium,Lyon,France,True,True,3,2,6,1,0,0,0,0,2,0,0,0,,,archive
+2023-09-24,Scotland,Tonga,45,17,Rugby World Cup 2023,Stade de Nice,Nice,France,True,True,7,5,0,0,0,0,2,2,1,0,0,0,,,archive
+2023-09-27,Uruguay,Namibia,36,26,Rugby World Cup 2023,Groupama Stadium,Lyon,France,True,True,5,4,1,0,0,0,2,2,4,0,0,0,,,archive
+2023-09-28,Japan,Samoa,28,22,Rugby World Cup 2023,Stadium de Toulouse,Toulouse,France,True,True,3,2,3,0,0,0,3,2,1,0,0,0,,,archive
+2023-09-29,New Zealand,Italy,96,17,Rugby World Cup 2023,Groupama Stadium,Lyon,France,True,True,14,13,0,0,0,0,2,2,1,0,0,0,,,archive
+2023-09-30,Scotland,Romania,84,0,Rugby World Cup 2023,Decathlon Arena,Lille,France,True,True,12,12,0,0,0,0,0,0,0,0,0,0,,,archive
+2023-09-30,Fiji,Georgia,17,12,Rugby World Cup 2023,Stade Matmut-Atlantique,Bordeaux,France,True,True,2,2,1,0,0,0,0,0,4,0,0,0,,,archive
+2023-09-30,Argentina,Chile,59,5,Rugby World Cup 2023,Stade de la Beaujoire,Nantes,France,True,True,8,8,1,0,0,0,1,0,0,0,0,0,,,archive
+2023-10-01,South Africa,Tonga,49,18,Rugby World Cup 2023,Stade Velodrome,Marseille,France,True,True,7,7,0,0,0,0,3,0,1,0,0,0,,,archive
+2023-10-01,Australia,Portugal,34,14,Rugby World Cup 2023,Stade Geoffroy-Guichard,St-Etienne,France,True,True,5,3,1,0,0,0,2,2,0,0,0,0,,,archive
+2023-10-05,New Zealand,Uruguay,73,0,Rugby World Cup 2023,Groupama Stadium,Lyon,France,True,True,11,9,0,0,0,0,0,0,0,0,0,0,,,archive
+2023-10-06,France,Italy,60,7,Rugby World Cup 2023,Groupama Stadium,Lyon,France,False,True,8,7,2,0,0,0,1,1,0,0,0,0,,,archive
+2023-10-07,Wales,Georgia,43,19,Rugby World Cup 2023,Stade de la Beaujoire,Nantes,France,True,True,6,5,1,0,0,0,3,2,0,0,0,0,,,archive
+2023-10-07,Ireland,Scotland,36,14,Rugby World Cup 2023,Stade de France,Saint-Denis,France,True,True,6,3,0,0,0,0,2,2,0,0,0,0,,,archive
+2023-10-07,England,Samoa,18,17,Rugby World Cup 2023,Decathlon Arena,Lille,France,True,True,2,1,2,0,0,0,2,2,1,0,0,0,,,archive
+2023-10-08,Tonga,Romania,45,24,Rugby World Cup 2023,Decathlon Arena,Lille,France,True,True,7,5,0,0,0,0,3,3,1,0,0,0,,,archive
+2023-10-08,Japan,Argentina,27,39,Rugby World Cup 2023,Stade de la Beaujoire,Nantes,France,True,True,3,3,1,1,0,0,5,4,2,0,0,0,,,archive
+2023-10-08,Fiji,Portugal,23,24,Rugby World Cup 2023,Stadium de Toulouse,Toulouse,France,True,True,2,2,3,0,0,0,3,3,1,0,0,0,,,archive
+2023-10-14,Wales,Argentina,17,29,Rugby World Cup 2023,Stade Velodrome,Marseille,France,True,True,2,2,1,0,0,0,2,2,5,0,0,0,,,archive
+2023-10-14,Ireland,New Zealand,24,28,Rugby World Cup 2023,Stade de France,Saint-Denis,France,True,True,2,2,1,0,0,1,3,2,3,0,0,0,,,archive
+2023-10-15,France,South Africa,28,29,Rugby World Cup 2023,Stade de France,Saint-Denis,France,False,True,3,2,3,0,0,0,4,3,1,0,0,0,,,archive
+2023-10-15,England,Fiji,30,24,Rugby World Cup 2023,Stade Velodrome,Marseille,France,True,True,2,1,5,1,0,0,3,3,1,0,0,0,,,archive
+2023-10-20,Argentina,New Zealand,6,44,Rugby World Cup 2023,Stade de France,Saint-Denis,France,True,True,0,0,2,0,0,0,7,3,1,0,0,0,,,archive
+2023-10-21,England,South Africa,15,16,Rugby World Cup 2023,Stade de France,Saint-Denis,France,True,True,0,0,4,1,0,0,1,1,3,0,0,0,,,archive
+2023-10-27,Argentina,England,23,26,Rugby World Cup 2023,Stade de France,Saint-Denis,France,True,True,2,2,3,0,0,0,2,2,4,0,0,0,,,archive
+2023-10-28,New Zealand,South Africa,11,12,Rugby World Cup 2023,Stade de France,Saint-Denis,France,True,True,1,0,2,0,0,0,0,0,4,0,0,0,,,archive
+2023-11-11,Spain,Canada,42,20,2023 La Vila International Rugby Cup,Campo de El Pantano,Villajoyosa,Spain,False,False,6,6,0,0,0,0,2,2,2,0,0,0,,,archive
+2023-11-18,Spain,USA,12,42,2023 La Vila International Rugby Cup,Campo de El Pantano,Villajoyosa,Spain,False,False,2,1,0,0,0,0,4,3,3,0,0,1,,,archive
 2024-02-02,France,Ireland,17,38,2024 Six Nations Championship,Orange Vélodrome,Marseille,France,False,False,2,2,1,0,0,0,5,5,1,0,0,0,,,archive
 2024-02-03,Wales,Scotland,26,27,2024 Six Nations Championship,Principality Stadium,Cardiff,Wales,False,False,4,3,0,0,0,0,3,3,2,0,0,0,,,archive
 2024-02-03,Italy,England,24,27,2024 Six Nations Championship,Stadio Olimpico,Roma,Italy,False,False,3,3,1,0,0,0,2,1,5,0,0,0,,,archive
@@ -4794,7 +4794,7 @@ date,home_team,away_team,home_score,away_score,competition,stadium,city,country,
 2024-06-22,Japan,England,17,52,2024 Men's Internationals,Japan National Stadium,Tokyo,Japan,False,False,2,2,1,0,0,0,8,6,0,0,0,0,,,archive
 2024-07-05,Georgia,Fiji,12,21,2024 Men's Internationals,Adjarabet Arena,Batumi,Georgia,False,False,0,0,4,0,0,0,3,0,2,0,0,0,,,archive
 2024-07-05,Samoa,Italy,33,25,2024 Men's Internationals,Apia Park,Apia,Samoa,False,False,4,2,3,0,0,0,3,2,2,0,0,0,,,archive
-2024-07-05,USA,Romania,20,22,2024 Men's Internationals,SeatGeek Stadium,Chicago,United States,True,False,2,2,2,0,0,0,1,1,5,0,0,0,,,archive
+2024-07-05,USA,Romania,20,22,2024 Men's Internationals,SeatGeek Stadium,Chicago,United States,False,False,2,2,2,0,0,0,1,1,5,0,0,0,,,archive
 2024-07-06,Canada,Scotland,12,73,2024 Men's Internationals,TD Place Stadium,Ottawa,Canada,False,False,2,1,0,0,0,0,11,9,0,0,0,0,,,archive
 2024-07-06,Argentina,France,13,28,2024 Men's Internationals,Estadio Malvinas Argentinas,Mendoza,Argentina,False,False,2,0,1,0,0,0,3,2,3,0,0,0,,,archive
 2024-07-06,Chile,Hong Kong,22,17,2024 Men's Internationals,Estadio Fiscal,Talca,Chile,False,False,3,2,1,0,0,0,2,2,1,0,0,0,,,archive
@@ -4804,7 +4804,7 @@ date,home_team,away_team,home_score,away_score,competition,stadium,city,country,
 2024-07-10,Uruguay,France,28,43,2024 Men's Internationals,Estadio Charrúa,Montevideo,Uruguay,False,False,3,3,0,0,0,1,4,4,5,0,0,0,,,archive
 2024-07-12,Tonga,Italy,14,36,2024 Men's Internationals,Teufaiva Stadium,Nuku'alofa,Tonga,False,False,2,2,0,0,0,0,4,3,1,0,0,1,,,archive
 2024-07-12,Canada,Romania,35,22,2024 Men's Internationals,TD Place Stadium,Ottawa,Canada,False,False,4,3,3,0,0,0,3,2,1,0,0,0,,,archive
-2024-07-12,USA,Scotland,7,42,2024 Men's Internationals,Audi Field,Washington D.C.,United States,True,False,1,1,0,0,0,0,6,6,0,0,0,0,,,archive
+2024-07-12,USA,Scotland,7,42,2024 Men's Internationals,Audi Field,Washington D.C.,United States,False,False,1,1,0,0,0,0,6,6,0,0,0,0,,,archive
 2024-07-13,Argentina,France,33,25,2024 Men's Internationals,Estadio José Amalfitani,Buenos Aires,Argentina,False,False,4,3,0,0,0,1,3,2,2,0,0,0,,,archive
 2024-07-13,South Africa,Ireland,24,25,2024 Men's Internationals,Hollywoodbets Kings Park,Durban,South Africa,False,False,0,0,8,0,0,0,1,1,4,2,0,0,,,archive
 2024-07-13,Namibia,Portugal,22,37,2024 Men's Internationals,Hage Geingob Rugby Stadium,Windhoek,Namibia,False,False,1,1,5,0,0,0,4,4,3,0,0,0,,,archive
@@ -4819,7 +4819,7 @@ date,home_team,away_team,home_score,away_score,competition,stadium,city,country,
 2024-07-20,South Africa,Portugal,64,21,2024 Men's Internationals,Toyota Stadium,Bloemfontein,South Africa,False,False,10,7,0,0,0,0,3,3,0,0,0,0,,,archive
 2024-07-20,Australia,Georgia,40,29,2024 Men's Internationals,Allianz Stadium,Sydney | Gadigal,Australia,False,False,6,5,0,0,0,0,4,3,1,0,0,0,,,archive
 2024-07-21,Japan,Italy,14,42,2024 Men's Internationals,Sapporo Dome,Sapporo,Japan,False,False,2,2,0,0,0,0,5,4,3,0,0,0,,,archive
-2024-07-24,Namibia,Zimbabwe,10,32,2024 Rugby Africa Cup,Mandela National Stadium,Namboole,Uganda,True,False,,,,,,,,,,,,,,,
+2024-07-24,Namibia,Zimbabwe,10,32,2024 Rugby Africa Cup,Mandela National Stadium,Namboole,Uganda,True,False,1,1,1,0,0,0,4,3,2,0,0,0,,,archive
 2024-07-27,Uruguay,Scotland,19,31,2024 Men's Internationals,Estadio Charrúa,Montevideo,Uruguay,False,False,3,2,0,0,0,0,5,3,0,0,0,0,,,archive
 2024-08-10,New Zealand,Argentina,30,38,2024 The Rugby Championship,Sky Stadium,Wellington,New Zealand,False,False,3,3,3,0,0,0,4,3,4,0,0,0,,,archive
 2024-08-10,Australia,South Africa,7,33,2024 The Rugby Championship,Suncorp Stadium,Brisbane | Meeanjin,Australia,False,False,1,1,0,0,0,0,5,4,0,0,0,0,,,archive
@@ -4903,7 +4903,7 @@ date,home_team,away_team,home_score,away_score,competition,stadium,city,country,
 2025-07-05,New Zealand,France,31,27,2025 Men's Internationals,Forsyth Barr Stadium,Dunedin,New Zealand,False,False,4,4,1,0,0,0,3,3,2,0,0,0,,,archive
 2025-07-05,Japan,Wales,24,19,2025 Men's Internationals,Mikuni World Stadium,Kitakyushu,Japan,False,False,3,3,1,0,0,0,2,1,0,0,0,1,,,archive
 2025-07-05,Georgia,Ireland,5,34,2025 Men's Internationals,Mikheil Meskhi Stadium,Tbilisi,Georgia,False,False,1,0,0,0,0,0,4,4,2,0,0,0,,,archive
-2025-07-05,Chile,Romania,40,16,2025 Men's Internationals,Estadio Nacional,Santiago,Chile,False,False,,,,,,,,,,,,,,,
+2025-07-05,Chile,Romania,40,16,2025 Men's Internationals,Estadio Nacional,Santiago,Chile,False,False,5,3,3,0,0,0,1,1,3,0,0,0,,,archive
 2025-07-05,Argentina,England,12,35,2025 Men's Internationals,Estadio Jorge Hirschi,Buenos Aires,Argentina,False,False,2,1,0,0,0,0,4,3,2,1,0,0,,,archive
 2025-07-06,Australia,Fiji,21,18,2025 Men's Internationals,McDonald Jones Stadium,Newcastle | Awabakal-Worimi,Australia,False,False,3,3,0,0,0,0,2,1,2,0,0,0,,,archive
 2025-07-12,USA,Spain,20,31,2025 Men's Internationals,American Legion Memorial Stadium,Charlotte,United States,False,False,2,2,2,0,0,0,4,4,1,0,0,0,,,archive
@@ -4920,7 +4920,7 @@ date,home_team,away_team,home_score,away_score,competition,stadium,city,country,
 2025-07-19,South Africa,Georgia,55,10,2025 Men's Internationals,Mbombela Stadium,Mbombela,South Africa,False,False,9,5,0,0,0,0,1,1,1,0,0,0,,,archive
 2025-07-19,New Zealand,France,29,19,2025 Men's Internationals,FMG Stadium,Hamilton,New Zealand,False,False,4,3,1,0,0,0,1,1,3,1,0,0,,,archive
 2025-07-19,Argentina,Uruguay,52,17,2025 Men's Internationals,Estadio Padre Ernesto Martearena,Salta,Argentina,False,False,7,5,0,0,0,1,2,2,1,0,0,0,,,archive
-2025-07-19,Namibia,Zimbabwe,28,30,2025 Confederation of African Rugby Championship,Mandela National Stadium,Namboole,Uganda,True,False,,,,,,,,,,,,,,,
+2025-07-19,Namibia,Zimbabwe,28,30,2025 Confederation of African Rugby Championship,Mandela National Stadium,Namboole,Uganda,True,False,3,2,3,0,0,0,3,3,3,0,0,0,,,archive
 2025-08-16,South Africa,Australia,22,38,2025 The Rugby Championship,Emirates Airline Park,Johannesburg,South Africa,False,False,3,2,1,0,0,0,6,4,0,0,0,0,,,archive
 2025-08-16,Argentina,New Zealand,24,41,2025 The Rugby Championship,Estadio Mario Alberto Kempes,Cordoba,Argentina,False,False,3,3,1,0,0,0,6,4,1,0,0,0,,,archive
 2025-08-22,Canada,USA,34,20,2025 Pacific Nations Cup,McMahon Stadium,Calgary,Canada,False,False,5,3,1,0,0,0,2,2,2,0,0,0,,,archive
@@ -5002,8 +5002,8 @@ date,home_team,away_team,home_score,away_score,competition,stadium,city,country,
 2026-03-14,France,England,48,46,2026 Six Nations Championship,Stade de France,Saint-Denis,France,False,False,5,5,2,0,0,1,7,4,1,0,0,0,,,archive
 2026-03-14,Wales,Italy,31,17,2026 Six Nations Championship,Principality Stadium,Cardiff,Wales,False,False,4,4,0,1,0,0,3,1,0,0,0,0,,,archive
 2026-03-14,Ireland,Scotland,43,21,2026 Six Nations Championship,Aviva Stadium,Dublin,Ireland,False,False,6,5,1,0,0,0,3,3,0,0,0,0,,,archive
-2026-03-15,Romania,Spain,23,29,2026 Rugby Europe International Championship,Estadio Ontime Butarque,Leganés,Spain,False,False,1,0,5,1,0,0,4,3,1,0,0,0,,,archive
-2026-03-15,Georgia,Portugal,17,19,2026 Rugby Europe International Championship,Estadio Ontime Butarque,Leganés,Spain,False,False,3,1,0,0,0,0,1,1,4,0,0,0,,,archive
+2026-03-15,Romania,Spain,23,29,2026 Rugby Europe Championship,Estadio Ontime Butarque,Leganés,Spain,False,False,1,0,5,1,0,0,4,3,1,0,0,0,,,archive
+2026-03-15,Georgia,Portugal,17,19,2026 Rugby Europe Championship,Estadio Ontime Butarque,Leganés,Spain,True,False,3,1,0,0,0,0,1,1,4,0,0,0,,,archive
 2026-07-04,Canada,Spain,42,42,2026 World Rugby Nations Cup,Clarke Stadium,Edmonton,Canada,False,False,6,6,0,0,0,0,6,6,0,0,0,0,,,archive
 2026-07-04,USA,Portugal,30,29,2026 World Rugby Nations Cup,Dick's Sporting Goods Park,Commerce City,USA,False,False,3,3,3,0,0,0,4,3,1,0,0,0,,,archive
 2026-07-04,Tonga,Zimbabwe,36,26,2026 World Rugby Nations Cup,Dick's Sporting Goods Park,Commerce City,USA,True,False,5,4,1,0,0,0,4,3,0,0,0,0,,,archive
@@ -5049,9 +5049,9 @@ date,home_team,away_team,home_score,away_score,competition,stadium,city,country,
 2026-09-05,Argentina,Australia,28,28,2026 Australia tour of Argentina,Estadio Malvinas Argentinas,Mendoza,Argentina,False,False,4,4,0,0,0,0,3,3,0,0,0,1,,,archive
 2026-09-05,Japan,Canada,57,12,2026 Lipovitan-D Challenge Cup,Denka Big Swan Stadium,Niigata,Japan,False,False,9,6,0,0,0,0,2,1,0,0,0,0,,,archive
 2026-09-05,South Africa,New Zealand,29,24,2026 New Zealand tour of South Africa,FNB Stadium,Johannesburg,South Africa,False,False,3,2,1,0,0,1,4,2,0,0,0,0,,,archive
-2026-09-12,South Africa,New Zealand,43,28,,M&T Bank Stadium,Baltimore,United States,True,False,6,5,1,0,0,0,4,4,0,0,0,0,,,archive
-2026-09-12,Japan,USA,63,14,2026 Pacific Nations Cup,Hanazono Rugby Stadium,,Japan,False,False,9,9,0,0,0,0,2,2,0,0,0,0,,,archive
-2026-09-12,Fiji,Canada,45,29,2026 Pacific Nations Cup,Hanazono Rugby Stadium,,Japan,True,False,,,,,,,,,,,,,,,
+2026-09-12,South Africa,New Zealand,43,28,2026 Rugby's Greatest Rivalry,M&T Bank Stadium,Baltimore,United States,True,False,6,5,1,0,0,0,4,4,0,0,0,0,,,archive
+2026-09-12,Japan,USA,63,14,2026 Pacific Nations Cup,Hanazono Rugby Stadium,Higashiosaka,Japan,False,False,9,9,0,0,0,0,2,2,0,0,0,0,,,archive
+2026-09-12,Fiji,Canada,45,29,2026 Pacific Nations Cup,Hanazono Rugby Stadium,Higashiosaka,Japan,True,False,7,5,0,0,0,0,4,3,1,0,0,0,,,archive
 2026-09-19,Canada,USA,19,16,2026 Pacific Nations Cup,Prince Chichibu Memorial Ground,Tokyo,Japan,True,False,3,2,0,0,0,0,1,1,3,0,0,0,,,archive
 2026-09-19,Japan,Fiji,20,15,2026 Pacific Nations Cup,Prince Chichibu Memorial Ground,Tokyo,Japan,False,False,3,1,1,0,0,0,2,1,1,0,0,0,,,archive
 2026-09-27,Australia,South Africa,42,38,2026 Men's Internationals,Optus Stadium,Perth,Australia,False,False,5,4,3,0,0,0,4,4,1,0,0,1,,,archive
