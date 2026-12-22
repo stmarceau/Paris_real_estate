@@ -23,8 +23,15 @@ describe('scoring breakdowns', () => {
     expect(breakdownMatchesScore(f)).toBe(true);
   });
 
-  it('some matches have no breakdown (e.g. the 2023 World Cup final)', () => {
-    expect(all.find((m) => m.date === '2023-10-28' && m.worldCup)!.breakdown).toBeUndefined();
+  it('the 2023 World Cup final, when the source has its breakdown, adds up to 11–12', () => {
+    // The archive added this breakdown in December 2026: check it rather than assume it is missing.
+    const f = all.find((m) => m.date === '2023-10-28' && m.worldCup)!;
+    expect([f.home, f.homeScore, f.awayScore, f.away]).toEqual(['New Zealand', 11, 12, 'South Africa']);
+    if (f.breakdown) expect(breakdownMatchesScore(f)).toBe(true);
+  });
+
+  it('not every match has a breakdown', () => {
+    expect(withBreakdown.length).toBeLessThan(all.length);
   });
 
   it('uses the values of each era (try worth 3 in 1950, 4 in 1980, 5 since 1992; penalty try 7 since 2017)', () => {
@@ -42,7 +49,8 @@ describe('scoring breakdowns', () => {
   });
 
   it('ESPN fills breakdowns the archive lacks (1987–2020)', () => {
-    expect(withBreakdown.filter((m) => m.breakdownSource === 'espn').length).toBeGreaterThan(2000);
+    // The share from ESPN shrinks as the archive adds its own breakdowns (2,088 in Nov 2026, 2,031 in Dec).
+    expect(withBreakdown.filter((m) => m.breakdownSource === 'espn').length).toBeGreaterThan(1000);
   });
 
   it('no scoring timeline or per-match detail files are published', () => {
